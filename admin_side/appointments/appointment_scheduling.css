@@ -1,0 +1,1267 @@
+/* Appointment Scheduling Specific Styles */
+
+.settings-container {
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.settings-header {
+    margin-bottom: 30px;
+}
+
+.settings-header h1 {
+    font-size: 1.8em;
+    color: var(--text-dark);
+    margin-bottom: 5px;
+}
+
+.settings-header p {
+    color: var(--text-light);
+    font-size: 1em;
+}
+
+/* Appointment Layout */
+.appointment-layout {
+    display: grid;
+    grid-template-columns: 1fr 350px;
+    gap: 25px;
+    height: calc(100vh - 200px);
+}
+
+/* Calendar Section */
+.calendar-section {
+    background-color: var(--white);
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+.calendar-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 25px;
+    border-bottom: 1px solid var(--border-color);
+    background-color: var(--white);
+}
+
+.calendar-nav {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.calendar-nav h2 {
+    margin: 0;
+    color: var(--text-dark);
+    font-size: 1.1em;
+    font-weight: 600;
+    min-width: 160px;
+    text-align: center;
+}
+
+.nav-btn {
+    background-color: var(--white);
+    color: var(--text-medium);
+    border: 1px solid var(--border-color);
+    width: 32px;
+    height: 32px;
+    border-radius: 5px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s;
+}
+
+.nav-btn:hover {
+    background-color: var(--accent-blue);
+    border-color: var(--primary-blue);
+    color: var(--primary-blue);
+}
+
+.calendar-actions {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.counselor-filter-group {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.9em;
+}
+
+.counselor-filter-group label {
+    white-space: nowrap;
+}
+
+.counselor-filter-group .small-select select {
+    padding: 6px 32px 6px 12px;
+    font-size: 0.9em;
+    border-radius: 999px;
+    border: 1px solid var(--border-color);
+    background-color: #f5f8ff;
+    color: var(--text-dark);
+    font-weight: 500;
+}
+
+.counselor-filter-group .small-select select:focus {
+    outline: none;
+    border-color: var(--primary-blue);
+    box-shadow: 0 0 0 2px rgba(0, 74, 173, 0.15);
+}
+
+.counselor-filter-group .small-select i {
+    right: 12px;
+    color: var(--primary-blue);
+}
+
+.counselor-filter-group .small-select select option {
+    font-size: 0.9em;
+    padding: 6px 8px;
+    color: var(--text-dark);
+}
+
+.calendar-grid-container {
+    flex: 1;
+    overflow: auto;
+    padding: 0 10px 10px;
+}
+
+.calendar-grid {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    grid-auto-rows: 1fr;
+    height: 100%;
+    min-height: 500px;
+}
+
+.day-label {
+    background-color: var(--accent-blue);
+    color: var(--primary-blue);
+    text-align: center;
+    padding: 12px 5px;
+    font-weight: 600;
+    font-size: 0.9em;
+    position: sticky;
+    top: 0;
+    z-index: 2;
+    border-right: 1px solid var(--border-color);
+}
+
+.day-label:last-child {
+    border-right: none;
+}
+
+.calendar-cell {
+    border: 1px solid var(--border-color);
+    padding: 8px;
+    position: relative;
+    background-color: var(--white);
+    min-height: 100px;
+    transition: background-color 0.2s;
+    cursor: pointer;
+}
+
+.calendar-cell:hover {
+    background-color: var(--accent-blue);
+}
+
+.calendar-cell.inactive {
+    background-color: var(--light-gray);
+    color: var(--text-light);
+    cursor: not-allowed;
+}
+
+.calendar-cell.today {
+    border: 2px solid var(--secondary-blue);
+    background-color: var(--accent-blue);
+}
+
+.calendar-cell .date-number {
+    font-weight: 600;
+    margin-bottom: 5px;
+    font-size: 1em;
+}
+
+.calendar-cell.today .date-number {
+    color: var(--primary-blue);
+}
+
+.calendar-events {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    max-height: 80px;
+    overflow-y: auto;
+}
+
+.calendar-event {
+    font-size: 0.75em;
+    padding: 5px 7px;
+    border-radius: 5px;
+    color: #1a1a1a;
+    cursor: pointer;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    transition: all 0.2s;
+    border: 2px solid rgba(0, 0, 0, 0.3);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+    font-weight: 600;
+    background-color: #e0e7ff;
+}
+
+.calendar-event:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.calendar-event.more {
+    background-color: var(--text-medium);
+    opacity: 0.7;
+    text-align: center;
+    font-style: italic;
+    cursor: default;
+}
+
+.calendar-event.more:hover {
+    transform: none;
+    box-shadow: none;
+}
+
+/* Appointment Type Colors */
+.calendar-event.counseling { 
+    background-color: #dbeafe; /* Light Blue */
+    border-color: #2563eb;
+    color: #1e40af;
+    font-weight: 600;
+}
+
+.calendar-event.accepted {
+    border: 2px solid #22c55e; /* Bright Green border */
+    background-color: #dcfce7;
+    color: #166534;
+    box-shadow: 0 0 4px rgba(34, 197, 94, 0.6);
+}
+
+.calendar-event.accepted::before {
+    content: '✓ ';
+    font-weight: bold;
+}
+.calendar-event.followup { 
+    background-color: #fed7aa; /* Light Orange */
+    border-color: #f59e0b;
+    color: #92400e;
+    font-weight: 600;
+}
+.calendar-event.admin { 
+    background-color: #d1fae5; /* Light Green */
+    border-color: #10b981;
+    color: #065f46;
+    font-weight: 600;
+}
+.calendar-event.emergency { 
+    background-color: #fee2e2; /* Light Red */
+    border-color: #ef4444;
+    color: #991b1b;
+    font-weight: 600;
+}
+
+/* Sidebar Styles */
+.appointment-sidebar {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* Settings Cards */
+.settings-card {
+    background-color: var(--white);
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.settings-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+}
+
+.settings-card-header {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.settings-card-icon {
+    width: 45px;
+    height: 45px;
+    border-radius: 8px;
+    background-color: var(--accent-blue);
+    color: var(--primary-blue);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 15px;
+    font-size: 1.2em;
+}
+
+.settings-card-header h3 {
+    font-size: 1.2em;
+    color: var(--text-dark);
+    font-weight: 600;
+    margin-right: auto;
+}
+
+.section-badge {
+    background-color: var(--primary-blue);
+    color: white;
+    border-radius: 12px;
+    padding: 4px 10px;
+    font-size: 0.8em;
+    font-weight: 600;
+    min-width: 20px;
+    text-align: center;
+}
+
+.settings-card-body {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* Appointment List */
+.appointment-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    max-height: 300px;
+    overflow-y: auto;
+    padding-right: 5px;
+}
+
+.appointment-list::-webkit-scrollbar {
+    width: 4px;
+}
+
+.appointment-list::-webkit-scrollbar-track {
+    background: var(--light-gray);
+    border-radius: 2px;
+}
+
+.appointment-list::-webkit-scrollbar-thumb {
+    background: var(--text-light);
+    border-radius: 2px;
+}
+
+.appointment-item {
+    display: flex;
+    gap: 12px;
+    padding: 12px;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    transition: all 0.2s;
+    cursor: pointer;
+    background-color: var(--white);
+}
+
+.appointment-item:hover {
+    border-color: var(--primary-blue);
+    box-shadow: 0 2px 8px rgba(26, 74, 141, 0.1);
+    transform: translateY(-1px);
+}
+
+.appointment-time {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-width: 70px;
+    flex-shrink: 0;
+}
+
+.appointment-time .time {
+    font-weight: 600;
+    font-size: 0.9em;
+    color: var(--text-dark);
+}
+
+.appointment-time .duration {
+    font-size: 0.75em;
+    color: var(--text-light);
+    margin-top: 3px;
+}
+
+.appointment-details {
+    flex: 1;
+    min-width: 0;
+}
+
+.appointment-details h4 {
+    margin: 0 0 5px;
+    font-size: 0.95em;
+    color: var(--text-dark);
+    font-weight: 600;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.appointment-type {
+    font-size: 0.8em;
+    font-weight: 600;
+    margin: 0 0 3px;
+    display: inline-block;
+    padding: 3px 8px;
+    border-radius: 10px;
+    color: white;
+    text-transform: capitalize;
+}
+
+.appointment-type.counseling { background-color: var(--primary-blue); }
+.appointment-type.followup { background-color: var(--warning); }
+.appointment-type.admin { background-color: var(--success); }
+.appointment-type.emergency { background-color: var(--danger); }
+
+/* Appointment Status Badges */
+.appointment-status-badge {
+    font-weight: 500;
+    white-space: nowrap;
+}
+
+.status-confirmed {
+    background-color: #d4edda;
+    color: #155724;
+}
+
+.status-declined {
+    background-color: #f8d7da;
+    color: #721c24;
+}
+
+.status-accepted {
+    background-color: #d1ecf1;
+    color: #0c5460;
+}
+
+.status-rejected {
+    background-color: #f8d7da;
+    color: #721c24;
+}
+
+.status-cancelled {
+    background-color: #e2e3e5;
+    color: #383d41;
+}
+
+.status-completed {
+    background-color: #c3e6cb;
+    color: #155724;
+}
+
+.status-pending-approval {
+    background-color: #fff3cd;
+    color: #856404;
+}
+
+.status-pending-confirmation {
+    background-color: #fff3cd;
+    color: #856404;
+}
+
+.appointment-notes {
+    font-size: 0.8em;
+    color: var(--text-light);
+    margin: 0;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.appointment-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    flex-shrink: 0;
+}
+
+.icon-btn {
+    background: none;
+    border: none;
+    color: var(--text-medium);
+    cursor: pointer;
+    width: 28px;
+    height: 28px;
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s;
+    font-size: 0.9em;
+}
+
+.icon-btn:hover {
+    background-color: var(--accent-blue);
+    color: var(--primary-blue);
+}
+
+.icon-btn.delete-appt:hover {
+    background-color: #fed7d7;
+    color: var(--danger);
+}
+
+/* Setting Items */
+.setting-item {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.setting-item label {
+    font-weight: 500;
+    color: var(--text-medium);
+    font-size: 0.95em;
+}
+
+.select-wrapper {
+    position: relative;
+}
+
+.select-wrapper select {
+    width: 100%;
+    padding: 10px 15px;
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+    background-color: var(--white);
+    appearance: none;
+    font-size: 0.95em;
+    cursor: pointer;
+    transition: border-color 0.2s;
+}
+
+.select-wrapper select:focus {
+    outline: none;
+    border-color: var(--secondary-blue);
+    box-shadow: 0 0 0 2px rgba(42, 111, 200, 0.2);
+}
+
+.select-wrapper i {
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    pointer-events: none;
+    color: var(--text-medium);
+}
+
+.setting-actions {
+    margin-top: 10px;
+}
+
+.full-width {
+    width: 100%;
+}
+
+/* Legend */
+.legend-container {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.legend-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.color-indicator {
+    width: 16px;
+    height: 16px;
+    border-radius: 3px;
+    flex-shrink: 0;
+}
+
+.color-indicator.counseling { background-color: var(--primary-blue); }
+.color-indicator.followup { background-color: var(--warning); }
+.color-indicator.admin { background-color: var(--success); }
+.color-indicator.emergency { background-color: var(--danger); }
+
+.legend-label {
+    font-size: 0.9em;
+    color: var(--text-medium);
+}
+
+/* Modal Styles */
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.6);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+    padding: 20px;
+    animation: fadeIn 0.3s ease;
+}
+
+.modal-overlay.active {
+    display: flex;
+}
+
+.modal-container {
+    background-color: var(--white);
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    width: 100%;
+    max-width: 600px;
+    max-height: 90vh;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    animation: slideUp 0.3s ease;
+}
+
+.modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    border-bottom: 1px solid var(--border-color);
+    background-color: var(--white);
+}
+
+.modal-header h2 {
+    margin: 0;
+    font-size: 1.3em;
+    color: var(--text-dark);
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.close-modal {
+    background: none;
+    border: none;
+    font-size: 1.8em;
+    color: var(--text-medium);
+    cursor: pointer;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    transition: background-color 0.2s;
+}
+
+.close-modal:hover {
+    background-color: var(--accent-blue);
+    color: var(--primary-blue);
+}
+
+.modal-body {
+    flex: 1;
+    overflow-y: auto;
+    padding: 20px;
+}
+
+.modal-footer {
+    display: flex;
+    justify-content: flex-end;
+    gap: 15px;
+    padding: 20px;
+    border-top: 1px solid var(--border-color);
+    background-color: var(--light-gray);
+}
+
+.modal-footer .danger-btn {
+    background-color: var(--danger);
+    color: var(--white);
+    margin-right: auto;
+}
+
+.modal-footer .danger-btn:hover {
+    background-color: #c53030;
+    box-shadow: 0 4px 12px rgba(229, 62, 62, 0.4);
+}
+
+/* Form Styles */
+.form-section {
+    margin-bottom: 20px;
+}
+
+.form-section h3 {
+    font-size: 1.1em;
+    color: var(--text-dark);
+    margin-bottom: 15px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid var(--border-color);
+    font-weight: 600;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+.input-group {
+    text-align: left;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 500;
+    font-size: 0.9em;
+    color: var(--text-medium);
+}
+
+.required {
+    color: var(--danger);
+}
+
+.input-group input,
+.input-group textarea,
+.input-group select {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+    font-size: 0.9em;
+    font-family: inherit;
+    transition: all 0.2s;
+    background-color: var(--white);
+}
+
+.input-group input:focus,
+.input-group textarea:focus,
+.input-group select:focus {
+    outline: none;
+    border-color: var(--secondary-blue);
+    box-shadow: 0 0 0 2px rgba(42, 111, 200, 0.2);
+}
+
+.input-group textarea {
+    resize: vertical;
+    min-height: 80px;
+}
+
+.input-group.full-width {
+    grid-column: 1 / -1;
+}
+
+.checkbox-group {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.checkbox-group input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    accent-color: var(--primary-blue);
+}
+
+.checkbox-group label {
+    margin: 0;
+    font-weight: normal;
+    color: var(--text-medium);
+    cursor: pointer;
+}
+
+/* Notification Styles */
+.notification {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    background-color: var(--white);
+    border-radius: 8px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+    padding: 15px;
+    display: none;
+    z-index: 1100;
+    max-width: 400px;
+    border-left: 4px solid var(--success);
+    animation: slideInRight 0.3s ease;
+}
+
+.notification.active {
+    display: block;
+}
+
+.notification.success {
+    border-left-color: var(--success);
+}
+
+.notification.error {
+    border-left-color: var(--danger);
+}
+
+.notification.info {
+    border-left-color: var(--primary-blue);
+}
+
+.notification-content {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+}
+
+.notification i {
+    font-size: 1.5em;
+    margin-top: 2px;
+    flex-shrink: 0;
+}
+
+.notification.success i {
+    color: var(--success);
+}
+
+.notification.error i {
+    color: var(--danger);
+}
+
+.notification.info i {
+    color: var(--primary-blue);
+}
+
+.notification-text {
+    flex: 1;
+    min-width: 0;
+}
+
+.notification-text h4 {
+    margin: 0 0 5px;
+    font-size: 1em;
+    color: var(--text-dark);
+    font-weight: 600;
+}
+
+.notification-text p {
+    margin: 0;
+    font-size: 0.9em;
+    color: var(--text-light);
+    line-height: 1.4;
+}
+
+/* Quick Range / Period Buttons (e.g. Today / This Week / This Month / This Year / Custom Range) */
+.range-buttons {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.range-button {
+    background-color: var(--accent-blue);
+    color: var(--primary-blue);
+    border: 1px solid var(--border-color);
+    padding: 10px 18px;
+    border-radius: 12px;
+    font-size: 0.95em;
+    font-weight: 600;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    transition: all 0.15s ease;
+    user-select: none;
+}
+
+.range-button i {
+    font-size: 1em;
+    color: var(--primary-blue);
+}
+
+.range-button:hover {
+    background-color: #e6f0ff;
+    border-color: var(--primary-blue);
+    color: var(--primary-blue);
+    transform: translateY(-2px);
+}
+
+.range-button:active {
+    transform: translateY(0);
+    opacity: 0.95;
+}
+
+.range-button:focus {
+    outline: none;
+    box-shadow: 0 0 0 4px rgba(26, 74, 141, 0.12);
+    border-color: var(--primary-blue);
+}
+
+/* Selected / Active state */
+.range-button.active,
+.range-button.selected {
+    background-color: var(--primary-blue);
+    color: #fff;
+    border-color: var(--primary-blue);
+}
+
+.range-button.active i,
+.range-button.selected i {
+    color: #fff;
+}
+
+
+.notification-close {
+    background: none;
+    border: none;
+    font-size: 1.2em;
+    color: var(--text-medium);
+    cursor: pointer;
+    margin-left: auto;
+    align-self: flex-start;
+    flex-shrink: 0;
+    width: 24px;
+    height: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 4px;
+    transition: background-color 0.2s;
+}
+
+.notification-close:hover {
+    background-color: var(--accent-blue);
+}
+
+/* Empty States */
+.empty-state {
+    text-align: center;
+    padding: 30px 20px;
+    color: var(--text-light);
+}
+
+.empty-state i {
+    font-size: 3em;
+    margin-bottom: 15px;
+    opacity: 0.5;
+}
+
+.empty-state h3 {
+    margin: 0 0 10px;
+    color: var(--text-medium);
+    font-size: 1.1em;
+}
+
+.empty-state p {
+    margin: 0;
+    font-size: 0.9em;
+}
+
+/* Loading States */
+.loading {
+    opacity: 0.6;
+    pointer-events: none;
+    position: relative;
+}
+
+.loading::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 20px;
+    height: 20px;
+    margin: -10px 0 0 -10px;
+    border: 2px solid var(--primary-blue);
+    border-top: 2px solid transparent;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes slideUp {
+    from { 
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to { 
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes slideInRight {
+    from { 
+        opacity: 0;
+        transform: translateX(100%);
+    }
+    to { 
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+    .appointment-layout {
+        grid-template-columns: 1fr;
+        height: auto;
+        gap: 20px;
+    }
+    
+    .appointment-sidebar {
+        order: -1;
+    }
+    
+    .calendar-grid {
+        min-height: 400px;
+    }
+    
+    .settings-card {
+        padding: 20px;
+    }
+}
+
+@media (max-width: 768px) {
+    .calendar-header {
+        flex-direction: column;
+        gap: 15px;
+        align-items: flex-start;
+    }
+    
+    .calendar-nav {
+        width: 100%;
+        justify-content: center;
+    }
+    
+    .calendar-actions {
+        width: 100%;
+        justify-content: space-between;
+    }
+    
+    .form-row {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+    
+    .modal-body {
+        padding: 15px;
+    }
+    
+    .modal-footer {
+        flex-direction: column-reverse;
+        gap: 10px;
+    }
+    
+    .action-btn {
+        width: 100%;
+        justify-content: center;
+    }
+    
+    .appointment-item {
+        flex-direction: column;
+        gap: 10px;
+    }
+    
+    .appointment-time {
+        flex-direction: row;
+        justify-content: space-between;
+        width: 100%;
+    }
+    
+    .appointment-actions {
+        flex-direction: row;
+        justify-content: flex-end;
+        width: 100%;
+    }
+}
+
+@media (max-width: 600px) {
+    .content-area {
+        padding: 15px;
+    }
+    
+    .calendar-nav h2 {
+        font-size: 1.2em;
+        min-width: 150px;
+    }
+    
+    .settings-card {
+        padding: 15px;
+    }
+    
+    .settings-card-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+    
+    .settings-card-icon {
+        margin-right: 0;
+    }
+    
+    .settings-card-header h3 {
+        margin-right: 0;
+    }
+    
+    .modal-overlay {
+        padding: 10px;
+    }
+    
+    .modal-header {
+        padding: 15px;
+    }
+    
+    .modal-body {
+        padding: 15px;
+    }
+    
+    .modal-footer {
+        padding: 15px;
+    }
+    
+    .notification {
+        right: 10px;
+        left: 10px;
+        max-width: none;
+    }
+    
+    .day-label {
+        font-size: 0.8em;
+        padding: 10px 2px;
+    }
+    
+    .calendar-cell {
+        padding: 5px;
+        min-height: 80px;
+    }
+    
+    .calendar-event {
+        font-size: 0.7em;
+        padding: 3px 4px;
+    }
+}
+
+@media (max-width: 480px) {
+    .calendar-actions {
+        flex-direction: column;
+        gap: 8px;
+        width: 100%;
+    }
+    
+    .calendar-actions .action-btn {
+        width: 100%;
+        justify-content: center;
+    }
+    
+    .appointment-layout {
+        gap: 15px;
+    }
+    
+    .settings-header h1 {
+        font-size: 1.5em;
+    }
+    
+    .settings-header p {
+        font-size: 0.9em;
+    }
+}
+
+/* Print Styles */
+@media print {
+    .appointment-sidebar,
+    .topbar-actions,
+    .calendar-actions,
+    .modal-overlay {
+        display: none !important;
+    }
+    
+    .appointment-layout {
+        grid-template-columns: 1fr;
+    }
+    
+    .calendar-section {
+        box-shadow: none;
+        border: 1px solid #ccc;
+    }
+    
+    .settings-card {
+        box-shadow: none;
+        border: 1px solid #ccc;
+        break-inside: avoid;
+    }
+}
+
+/* Student search dropdown styles */
+#student-search-dropdown {
+    background-color: var(--white);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    box-shadow: 0 8px 20px rgba(6, 24, 44, 0.12);
+    max-height: 320px;
+    overflow-y: auto;
+    font-size: 0.95em;
+    color: var(--text-dark);
+    padding: 6px 0;
+}
+
+#student-search-dropdown .search-row {
+    padding: 10px 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    cursor: pointer;
+}
+
+#student-search-dropdown .search-row:hover {
+    background-color: var(--accent-blue);
+    color: var(--primary-blue);
+}
+
+#student-search-dropdown .search-row .meta {
+    font-size: 12px;
+    color: var(--text-light);
+}
+
+@media (max-width: 768px) {
+    #student-search-dropdown { max-height: 240px; }
+}
+
+/* Pending Requests Styles */
+.appointment-item.pending {
+    border-left: 3px solid var(--warning);
+    background-color: var(--white);
+    margin-bottom: 10px;
+    padding: 10px;
+    border-radius: 6px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.appointment-item.pending:hover {
+    background-color: var(--light-gray);
+    transform: translateY(-2px);
+    transition: all 0.2s;
+}

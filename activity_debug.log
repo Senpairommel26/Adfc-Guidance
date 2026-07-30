@@ -1,0 +1,1580 @@
+2026-01-13 02:32:11 - logActivity called: action=logout, table=guidance_users, record=20
+  UserID: 20
+  Result: SUCCESS
+  Last Insert ID: 150
+2026-01-13 02:32:28 - logActivity called: action=login, table=guidance_users, record=4
+  UserID: 4
+  Result: SUCCESS
+  Last Insert ID: 151
+2026-01-13 02:45:32 - logActivity called: action=logout, table=guidance_users, record=4
+  UserID: 4
+  Result: SUCCESS
+  Last Insert ID: 152
+2026-01-13 03:03:24 - logActivity called: action=login, table=guidance_users, record=4
+  UserID: 4
+  Result: SUCCESS
+  Last Insert ID: 153
+2026-01-13 03:03:53 - logActivity called: action=logout, table=guidance_users, record=4
+  UserID: 4
+  Result: SUCCESS
+  Last Insert ID: 154
+2026-01-13 09:59:35 - logActivity called: action=login, table=guidance_users, record=17
+  UserID: 17
+  Result: SUCCESS
+  Last Insert ID: 155
+2026-01-13 10:00:14 - logActivity called: action=appointment_scheduled, table=appointments, record=4
+  UserID: 17
+  Result: SUCCESS
+  Last Insert ID: 156
+2026-01-13 10:00:21 - logActivity called: action=logout, table=guidance_users, record=17
+  UserID: 17
+  Result: SUCCESS
+  Last Insert ID: 157
+2026-01-13 10:00:32 - logActivity called: action=login, table=guidance_users, record=18
+  UserID: 18
+  Result: SUCCESS
+  Last Insert ID: 158
+2026-01-13 10:01:08 - logActivity called: action=logout, table=guidance_users, record=18
+  UserID: 18
+  Result: SUCCESS
+  Last Insert ID: 159
+2026-01-13 10:01:29 - logActivity called: action=login, table=guidance_users, record=20
+  UserID: 20
+  Result: SUCCESS
+  Last Insert ID: 160
+2026-01-13 10:02:45 - logActivity called: action=appointment_scheduled, table=appointments, record=5
+  UserID: 20
+  Result: SUCCESS
+  Last Insert ID: 161
+2026-01-13 10:02:48 - logActivity called: action=appointment_scheduled, table=appointments, record=6
+  UserID: 20
+  Result: SUCCESS
+  Last Insert ID: 162
+2026-01-13 10:02:50 - logActivity called: action=logout, table=guidance_users, record=20
+  UserID: 20
+  Result: SUCCESS
+  Last Insert ID: 163
+2026-01-13 10:02:59 - logActivity called: action=login, table=guidance_users, record=19
+  UserID: 19
+  Result: SUCCESS
+  Last Insert ID: 164
+2026-01-13 10:16:17 - logActivity called: action=logout, table=guidance_users, record=19
+  UserID: 19
+  Result: SUCCESS
+  Last Insert ID: 165
+2026-01-13 10:16:28 - logActivity called: action=login, table=guidance_users, record=20
+  UserID: 20
+  Result: SUCCESS
+  Last Insert ID: 166
+2026-01-13 10:16:42 - logActivity called: action=appointment_cancelled, table=appointments, record=6
+  UserID: 20
+  Result: SUCCESS
+  Last Insert ID: 167
+2026-01-13 10:16:46 - logActivity called: action=appointment_cancelled, table=appointments, record=5
+  UserID: 20
+  Result: SUCCESS
+  Last Insert ID: 168
+2026-01-13 10:17:03 - logActivity called: action=appointment_scheduled, table=appointments, record=7
+  UserID: 20
+  Result: SUCCESS
+  Last Insert ID: 169
+2026-01-13 10:17:08 - logActivity called: action=logout, table=guidance_users, record=20
+  UserID: 20
+  Result: SUCCESS
+  Last Insert ID: 170
+2026-01-13 10:17:15 - logActivity called: action=login, table=guidance_users, record=19
+  UserID: 19
+  Result: SUCCESS
+  Last Insert ID: 171
+2026-01-13 10:19:08 - logActivity called: action=logout, table=guidance_users, record=19
+  UserID: 19
+  Result: SUCCESS
+  Last Insert ID: 172
+2026-01-13 10:19:21 - logActivity called: action=login, table=guidance_users, record=20
+  UserID: 20
+  Result: SUCCESS
+  Last Insert ID: 173
+2026-01-13 10:19:32 - logActivity called: action=appointment_cancelled, table=appointments, record=7
+  UserID: 20
+  Result: SUCCESS
+  Last Insert ID: 174
+2026-01-13 10:19:47 - logActivity called: action=appointment_scheduled, table=appointments, record=8
+  UserID: 20
+  Result: SUCCESS
+  Last Insert ID: 175
+2026-01-13 10:19:53 - logActivity called: action=logout, table=guidance_users, record=20
+  UserID: 20
+  Result: SUCCESS
+  Last Insert ID: 176
+2026-01-13 10:20:02 - logActivity called: action=login, table=guidance_users, record=19
+  UserID: 19
+  Result: SUCCESS
+  Last Insert ID: 177
+2026-01-13 10:29:32 - logActivity called: action=logout, table=guidance_users, record=19
+  UserID: 19
+  Result: SUCCESS
+  Last Insert ID: 178
+2026-01-13 10:29:39 - logActivity called: action=login, table=guidance_users, record=18
+  UserID: 18
+  Result: SUCCESS
+  Last Insert ID: 179
+2026-01-13 10:30:13 - logActivity called: action=logout, table=guidance_users, record=18
+  UserID: 18
+  Result: SUCCESS
+  Last Insert ID: 180
+2026-01-13 10:30:37 - logActivity called: action=login, table=guidance_users, record=17
+  UserID: 17
+  Result: SUCCESS
+  Last Insert ID: 181
+2026-01-13 10:35:17 - logActivity called: action=appointment_scheduled, table=appointments, record=9
+  UserID: 17
+  Result: SUCCESS
+  Last Insert ID: 182
+2026-01-13 10:35:23 - logActivity called: action=logout, table=guidance_users, record=17
+  UserID: 17
+  Result: SUCCESS
+  Last Insert ID: 183
+2026-01-13 10:35:37 - logActivity called: action=login, table=guidance_users, record=18
+  UserID: 18
+  Result: SUCCESS
+  Last Insert ID: 184
+2026-01-13 12:23:47 - logActivity called: action=login, table=guidance_users, record=4
+  UserID: 4
+  Result: SUCCESS
+  Last Insert ID: 187
+2026-01-13 12:37:18 - logActivity called: action=logout, table=guidance_users, record=4
+  UserID: 4
+  Result: SUCCESS
+  Last Insert ID: 51
+2026-01-13 12:37:33 - logActivity called: action=login, table=guidance_users, record=4
+  UserID: 4
+  Result: SUCCESS
+  Last Insert ID: 52
+2026-01-13 12:42:28 - logActivity called: action=create_user_senior_counselor, table=guidance_users, record=38
+  UserID: 4
+  Result: SUCCESS
+  Last Insert ID: 53
+2026-01-13 12:42:37 - logActivity called: action=delete_student_profile, table=student_guidance, record=126
+  UserID: 4
+  Result: SUCCESS
+  Last Insert ID: 54
+2026-01-13 12:42:37 - logActivity called: action=delete_user, table=guidance_users, record=33
+  UserID: 4
+  Result: SUCCESS
+  Last Insert ID: 55
+2026-01-13 12:42:40 - logActivity called: action=delete_student_profile, table=student_guidance, record=125
+  UserID: 4
+  Result: SUCCESS
+  Last Insert ID: 56
+2026-01-13 12:42:40 - logActivity called: action=delete_user, table=guidance_users, record=32
+  UserID: 4
+  Result: SUCCESS
+  Last Insert ID: 57
+2026-01-13 12:42:42 - logActivity called: action=logout, table=guidance_users, record=4
+  UserID: 4
+  Result: SUCCESS
+  Last Insert ID: 58
+2026-01-13 12:45:44 - logActivity called: action=user_registration, table=users, record=40
+  UserID: NULL
+  Result: SUCCESS
+  Last Insert ID: 59
+2026-01-13 12:45:59 - logActivity called: action=login, table=guidance_users, record=40
+  UserID: 40
+  Result: SUCCESS
+  Last Insert ID: 60
+2026-01-13 12:46:11 - logActivity called: action=upload_profile_picture, table=student_guidance, record=126
+  UserID: 40
+  Result: SUCCESS
+  Last Insert ID: 61
+2026-01-13 12:46:17 - logActivity called: action=update_profile, table=student, record=126
+  UserID: 40
+  Result: SUCCESS
+  Last Insert ID: 62
+2026-01-13 12:46:20 - logActivity called: action=update_profile, table=student_guidance, record=126
+  UserID: 40
+  Result: SUCCESS
+  Last Insert ID: 63
+2026-01-13 12:46:26 - logActivity called: action=logout, table=guidance_users, record=40
+  UserID: 40
+  Result: SUCCESS
+  Last Insert ID: 64
+2026-01-13 12:46:42 - logActivity called: action=login, table=guidance_users, record=40
+  UserID: 40
+  Result: SUCCESS
+  Last Insert ID: 65
+2026-01-13 12:47:06 - logActivity called: action=flag_student_involvement, table=cases, record=1
+  UserID: 40
+  Result: SUCCESS
+  Last Insert ID: 66
+2026-01-13 12:47:06 - logActivity called: action=create_case, table=cases, record=1
+  UserID: 40
+  Result: SUCCESS
+  Last Insert ID: 67
+2026-01-13 12:47:13 - logActivity called: action=logout, table=guidance_users, record=40
+  UserID: 40
+  Result: SUCCESS
+  Last Insert ID: 68
+2026-01-13 12:47:20 - logActivity called: action=login, table=guidance_users, record=38
+  UserID: 38
+  Result: SUCCESS
+  Last Insert ID: 69
+2026-01-13 12:48:50 - logActivity called: action=delete_case, table=cases, record=1
+  UserID: 38
+  Result: SUCCESS
+  Last Insert ID: 70
+2026-01-13 12:49:15 - logActivity called: action=logout, table=guidance_users, record=38
+  UserID: 38
+  Result: SUCCESS
+  Last Insert ID: 71
+2026-01-13 12:50:05 - logActivity called: action=login, table=guidance_users, record=4
+  UserID: 4
+  Result: SUCCESS
+  Last Insert ID: 72
+2026-01-13 12:50:36 - logActivity called: action=logout, table=guidance_users, record=4
+  UserID: 4
+  Result: SUCCESS
+  Last Insert ID: 73
+2026-01-13 12:50:45 - logActivity called: action=login, table=guidance_users, record=40
+  UserID: 40
+  Result: SUCCESS
+  Last Insert ID: 74
+2026-01-13 12:51:04 - logActivity called: action=flag_student_involvement, table=cases, record=2
+  UserID: 40
+  Result: SUCCESS
+  Last Insert ID: 75
+2026-01-13 12:51:04 - logActivity called: action=create_case, table=cases, record=2
+  UserID: 40
+  Result: SUCCESS
+  Last Insert ID: 76
+2026-01-13 12:51:12 - logActivity called: action=logout, table=guidance_users, record=40
+  UserID: 40
+  Result: SUCCESS
+  Last Insert ID: 77
+2026-01-13 12:51:32 - logActivity called: action=login, table=guidance_users, record=4
+  UserID: 4
+  Result: SUCCESS
+  Last Insert ID: 78
+2026-01-13 12:51:58 - logActivity called: action=report_accepted, table=cases, record=2
+  UserID: 40
+  Result: SUCCESS
+  Last Insert ID: 79
+2026-01-13 12:52:21 - logActivity called: action=logout, table=guidance_users, record=4
+  UserID: 4
+  Result: SUCCESS
+  Last Insert ID: 80
+2026-01-13 12:52:33 - logActivity called: action=login, table=guidance_users, record=38
+  UserID: 38
+  Result: SUCCESS
+  Last Insert ID: 81
+2026-01-13 12:52:57 - logActivity called: action=logout, table=guidance_users, record=38
+  UserID: 38
+  Result: SUCCESS
+  Last Insert ID: 82
+2026-01-13 12:55:55 - logActivity called: action=user_registration, table=users, record=41
+  UserID: NULL
+  Result: SUCCESS
+  Last Insert ID: 83
+2026-01-13 12:56:03 - logActivity called: action=login, table=guidance_users, record=41
+  UserID: 41
+  Result: SUCCESS
+  Last Insert ID: 84
+2026-01-13 12:56:17 - logActivity called: action=upload_profile_picture, table=student_guidance, record=127
+  UserID: 41
+  Result: SUCCESS
+  Last Insert ID: 85
+2026-01-13 12:56:22 - logActivity called: action=update_profile, table=student, record=127
+  UserID: 41
+  Result: SUCCESS
+  Last Insert ID: 86
+2026-01-13 12:56:25 - logActivity called: action=update_profile, table=student_guidance, record=127
+  UserID: 41
+  Result: SUCCESS
+  Last Insert ID: 87
+2026-01-13 12:57:09 - logActivity called: action=create_case, table=cases, record=3
+  UserID: 41
+  Result: SUCCESS
+  Last Insert ID: 88
+2026-01-13 12:57:22 - logActivity called: action=logout, table=guidance_users, record=41
+  UserID: 41
+  Result: SUCCESS
+  Last Insert ID: 89
+2026-01-13 12:57:32 - logActivity called: action=login, table=guidance_users, record=38
+  UserID: 38
+  Result: SUCCESS
+  Last Insert ID: 90
+2026-01-13 12:57:48 - logActivity called: action=report_accepted, table=cases, record=3
+  UserID: 41
+  Result: SUCCESS
+  Last Insert ID: 91
+2026-01-13 12:58:29 - logActivity called: action=update_case, table=cases, record=3
+  UserID: 38
+  Result: SUCCESS
+  Last Insert ID: 92
+2026-01-13 12:58:42 - logActivity called: action=close_case, table=cases, record=2
+  UserID: 38
+  Result: SUCCESS
+  Last Insert ID: 93
+2026-01-13 13:00:33 - logActivity called: action=global_search, table=search, record=
+  UserID: 38
+  Result: SUCCESS
+  Last Insert ID: 94
+2026-01-13 13:00:40 - logActivity called: action=global_search, table=search, record=
+  UserID: 38
+  Result: SUCCESS
+  Last Insert ID: 95
+2026-01-13 13:03:33 - logActivity called: action=global_search, table=search, record=
+  UserID: 38
+  Result: SUCCESS
+  Last Insert ID: 96
+2026-01-13 13:03:54 - logActivity called: action=global_search, table=search, record=
+  UserID: 38
+  Result: SUCCESS
+  Last Insert ID: 97
+2026-01-13 13:03:55 - logActivity called: action=global_search, table=search, record=
+  UserID: 38
+  Result: SUCCESS
+  Last Insert ID: 98
+2026-01-13 13:04:03 - logActivity called: action=global_search, table=search, record=
+  UserID: 38
+  Result: SUCCESS
+  Last Insert ID: 99
+2026-01-13 13:04:04 - logActivity called: action=global_search, table=search, record=
+  UserID: 38
+  Result: SUCCESS
+  Last Insert ID: 100
+2026-01-13 13:04:05 - logActivity called: action=global_search, table=search, record=
+  UserID: 38
+  Result: SUCCESS
+  Last Insert ID: 101
+2026-01-13 13:04:09 - logActivity called: action=global_search, table=search, record=
+  UserID: 38
+  Result: SUCCESS
+  Last Insert ID: 102
+2026-01-13 13:04:17 - logActivity called: action=logout, table=guidance_users, record=38
+  UserID: 38
+  Result: SUCCESS
+  Last Insert ID: 103
+2026-01-13 13:04:24 - logActivity called: action=login, table=guidance_users, record=4
+  UserID: 4
+  Result: SUCCESS
+  Last Insert ID: 104
+2026-01-13 13:04:34 - logActivity called: action=global_search, table=search, record=
+  UserID: 4
+  Result: SUCCESS
+  Last Insert ID: 105
+2026-01-13 13:26:37 - logActivity called: action=global_search, table=search, record=
+  UserID: 4
+  Result: SUCCESS
+  Last Insert ID: 106
+2026-01-13 13:26:41 - logActivity called: action=global_search, table=search, record=
+  UserID: 4
+  Result: SUCCESS
+  Last Insert ID: 107
+2026-01-13 15:11:05 - logActivity called: action=logout, table=guidance_users, record=4
+  UserID: 4
+  Result: SUCCESS
+  Last Insert ID: 108
+2026-01-13 15:18:31 - logActivity called: action=user_registration, table=users, record=45
+  UserID: NULL
+  Result: SUCCESS
+  Last Insert ID: 85
+2026-01-13 15:18:41 - logActivity called: action=login, table=guidance_users, record=45
+  UserID: 45
+  Result: SUCCESS
+  Last Insert ID: 86
+2026-01-13 15:18:44 - logActivity called: action=logout, table=guidance_users, record=45
+  UserID: 45
+  Result: SUCCESS
+  Last Insert ID: 87
+2026-01-13 15:36:42 - logActivity called: action=login, table=guidance_users, record=4
+  UserID: 4
+  Result: SUCCESS
+  Last Insert ID: 88
+2026-01-13 16:20:44 - logActivity called: action=logout, table=guidance_users, record=4
+  UserID: 4
+  Result: SUCCESS
+  Last Insert ID: 89
+2026-01-13 16:24:02 - logActivity called: action=login, table=guidance_users, record=4
+  UserID: 4
+  Result: SUCCESS
+  Last Insert ID: 98
+2026-01-13 16:24:13 - logActivity called: action=logout, table=guidance_users, record=4
+  UserID: 4
+  Result: SUCCESS
+  Last Insert ID: 99
+2026-01-13 16:27:16 - logActivity called: action=user_registration, table=users, record=50
+  UserID: NULL
+  Result: SUCCESS
+  Last Insert ID: 102
+2026-01-13 16:27:45 - logActivity called: action=login, table=guidance_users, record=50
+  UserID: 50
+  Result: SUCCESS
+  Last Insert ID: 103
+2026-01-13 16:28:11 - logActivity called: action=logout, table=guidance_users, record=50
+  UserID: 50
+  Result: SUCCESS
+  Last Insert ID: 104
+2026-01-13 16:28:21 - logActivity called: action=login, table=guidance_users, record=4
+  UserID: 4
+  Result: SUCCESS
+  Last Insert ID: 105
+2026-01-13 16:28:35 - logActivity called: action=logout, table=guidance_users, record=4
+  UserID: 4
+  Result: SUCCESS
+  Last Insert ID: 106
+2026-01-13 16:30:09 - logActivity called: action=login, table=guidance_users, record=50
+  UserID: 50
+  Result: SUCCESS
+  Last Insert ID: 107
+2026-01-13 16:30:16 - logActivity called: action=upload_profile_picture, table=student_guidance, record=130
+  UserID: 50
+  Result: SUCCESS
+  Last Insert ID: 108
+2026-01-13 16:30:18 - logActivity called: action=update_profile, table=student, record=130
+  UserID: 50
+  Result: SUCCESS
+  Last Insert ID: 109
+2026-01-13 16:30:26 - logActivity called: action=update_profile, table=student_guidance, record=130
+  UserID: 50
+  Result: SUCCESS
+  Last Insert ID: 110
+2026-01-13 16:30:32 - logActivity called: action=logout, table=guidance_users, record=50
+  UserID: 50
+  Result: SUCCESS
+  Last Insert ID: 111
+2026-01-13 16:30:58 - logActivity called: action=login, table=guidance_users, record=4
+  UserID: 4
+  Result: SUCCESS
+  Last Insert ID: 112
+2026-01-13 16:31:11 - logActivity called: action=logout, table=guidance_users, record=4
+  UserID: 4
+  Result: SUCCESS
+  Last Insert ID: 113
+2026-01-13 16:42:40 - logActivity called: action=login, table=guidance_users, record=50
+  UserID: 50
+  Result: SUCCESS
+  Last Insert ID: 119
+2026-01-13 16:51:16 - logActivity called: action=logout, table=guidance_users, record=50
+  UserID: 50
+  Result: SUCCESS
+  Last Insert ID: 124
+2026-01-13 16:52:25 - logActivity called: action=login, table=guidance_users, record=4
+  UserID: 4
+  Result: SUCCESS
+  Last Insert ID: 125
+2026-01-13 16:52:37 - logActivity called: action=logout, table=guidance_users, record=4
+  UserID: 4
+  Result: SUCCESS
+  Last Insert ID: 126
+2026-01-13 16:53:32 - logActivity called: action=login, table=guidance_users, record=33
+  UserID: 33
+  Result: SUCCESS
+  Last Insert ID: 127
+2026-01-13 16:53:48 - logActivity called: action=logout, table=guidance_users, record=33
+  UserID: 33
+  Result: SUCCESS
+  Last Insert ID: 128
+2026-01-13 17:01:34 - logActivity called: action=login, table=guidance_users, record=4
+  UserID: 4
+  Result: SUCCESS
+  Last Insert ID: 129
+2026-01-13 17:01:52 - logActivity called: action=delete_student_profile, table=student_guidance, record=126
+  UserID: 4
+  Result: SUCCESS
+  Last Insert ID: 130
+2026-01-13 17:01:53 - logActivity called: action=delete_user, table=guidance_users, record=33
+  UserID: 4
+  Result: SUCCESS
+  Last Insert ID: 131
+2026-01-13 17:01:57 - logActivity called: action=delete_student_profile, table=student_guidance, record=125
+  UserID: 4
+  Result: SUCCESS
+  Last Insert ID: 132
+2026-01-13 17:01:57 - logActivity called: action=delete_user, table=guidance_users, record=32
+  UserID: 4
+  Result: SUCCESS
+  Last Insert ID: 133
+2026-01-13 17:02:00 - logActivity called: action=logout, table=guidance_users, record=4
+  UserID: 4
+  Result: SUCCESS
+  Last Insert ID: 134
+2026-01-13 17:09:55 - logActivity called: action=user_registration, table=users, record=46
+  UserID: NULL
+  Result: SUCCESS
+  Last Insert ID: 90
+2026-01-13 17:10:05 - logActivity called: action=login, table=guidance_users, record=46
+  UserID: 46
+  Result: SUCCESS
+  Last Insert ID: 91
+2026-01-13 17:11:00 - logActivity called: action=upload_profile_picture, table=student_guidance, record=128
+  UserID: 46
+  Result: SUCCESS
+  Last Insert ID: 92
+2026-01-13 17:11:06 - logActivity called: action=update_profile, table=student, record=128
+  UserID: 46
+  Result: SUCCESS
+  Last Insert ID: 93
+2026-01-13 17:11:13 - logActivity called: action=update_profile, table=student_guidance, record=128
+  UserID: 46
+  Result: SUCCESS
+  Last Insert ID: 94
+2026-01-13 18:18:43 - logActivity called: action=login, table=guidance_users, record=4
+  UserID: 4
+  Result: SUCCESS
+  Last Insert ID: 95
+2026-01-13 18:18:54 - logActivity called: action=delete_student_profile, table=student_guidance, record=125
+  UserID: 4
+  Result: SUCCESS
+  Last Insert ID: 96
+2026-01-13 18:18:54 - logActivity called: action=delete_user, table=guidance_users, record=32
+  UserID: 4
+  Result: SUCCESS
+  Last Insert ID: 97
+2026-01-13 18:18:57 - logActivity called: action=delete_student_profile, table=student_guidance, record=126
+  UserID: 4
+  Result: SUCCESS
+  Last Insert ID: 98
+2026-01-13 18:18:57 - logActivity called: action=delete_user, table=guidance_users, record=33
+  UserID: 4
+  Result: SUCCESS
+  Last Insert ID: 99
+2026-01-13 18:19:01 - logActivity called: action=delete_student_profile, table=student_guidance, record=128
+  UserID: 4
+  Result: SUCCESS
+  Last Insert ID: 100
+2026-01-13 18:19:01 - logActivity called: action=delete_user, table=guidance_users, record=46
+  UserID: 4
+  Result: SUCCESS
+  Last Insert ID: 101
+2026-01-13 18:19:44 - logActivity called: action=global_search, table=search, record=
+  UserID: 4
+  Result: SUCCESS
+  Last Insert ID: 102
+2026-01-13 18:19:46 - logActivity called: action=global_search, table=search, record=
+  UserID: 4
+  Result: SUCCESS
+  Last Insert ID: 103
+2026-01-13 18:19:59 - logActivity called: action=logout, table=guidance_users, record=4
+  UserID: 4
+  Result: SUCCESS
+  Last Insert ID: 104
+2026-01-13 18:20:20 - logActivity called: action=user_registration, table=users, record=47
+  UserID: NULL
+  Result: SUCCESS
+  Last Insert ID: 105
+2026-01-13 18:20:27 - logActivity called: action=login, table=guidance_users, record=47
+  UserID: 47
+  Result: SUCCESS
+  Last Insert ID: 106
+2026-01-13 18:20:32 - logActivity called: action=logout, table=guidance_users, record=47
+  UserID: 47
+  Result: SUCCESS
+  Last Insert ID: 107
+2026-01-13 18:20:44 - logActivity called: action=login, table=guidance_users, record=4
+  UserID: 4
+  Result: SUCCESS
+  Last Insert ID: 108
+2026-01-13 18:21:13 - logActivity called: action=delete_student_profile, table=student_guidance, record=128
+  UserID: 4
+  Result: SUCCESS
+  Last Insert ID: 109
+2026-01-13 18:21:13 - logActivity called: action=delete_user, table=guidance_users, record=47
+  UserID: 4
+  Result: SUCCESS
+  Last Insert ID: 110
+2026-01-13 23:33:57 - logActivity called: action=create_misconduct, table=misconducts, record=1
+  UserID: 4
+  Result: SUCCESS
+  Last Insert ID: 135
+2026-01-13 23:34:30 - logActivity called: action=update_misconduct, table=misconducts, record=1
+  UserID: 4
+  Result: SUCCESS
+  Last Insert ID: 136
+2026-01-14 00:27:43 - logActivity called: action=create_misconduct, table=misconducts, record=2
+  UserID: 4
+  Result: SUCCESS
+  Last Insert ID: 137
+2026-01-14 00:44:18 - logActivity called: action=login, table=guidance_users, record=4
+  UserID: 4
+  Result: SUCCESS
+  Last Insert ID: 138
+2026-01-14 00:46:09 - logActivity called: action=logout, table=guidance_users, record=4
+  UserID: 4
+  Result: SUCCESS
+  Last Insert ID: 139
+2026-01-14 01:36:49 - logActivity called: action=reduce_strikes, table=misconducts, record=1
+  UserID: 4
+  Result: SUCCESS
+  Last Insert ID: 140
+2026-01-14 02:01:15 - logActivity called: action=reduce_strikes, table=misconducts, record=2
+  UserID: 4
+  Result: SUCCESS
+  Last Insert ID: 141
+2026-01-14 02:06:20 - logActivity called: action=update_misconduct, table=misconducts, record=2
+  UserID: 4
+  Result: SUCCESS
+  Last Insert ID: 142
+2026-01-14 02:06:35 - logActivity called: action=reduce_strikes, table=misconducts, record=2
+  UserID: 4
+  Result: SUCCESS
+  Last Insert ID: 143
+2026-01-14 02:07:45 - logActivity called: action=create_user_senior_counselor, table=guidance_users, record=53
+  UserID: 4
+  Result: SUCCESS
+  Last Insert ID: 144
+2026-01-14 02:07:51 - logActivity called: action=logout, table=guidance_users, record=4
+  UserID: 4
+  Result: SUCCESS
+  Last Insert ID: 145
+2026-01-14 02:08:03 - logActivity called: action=login, table=guidance_users, record=53
+  UserID: 53
+  Result: SUCCESS
+  Last Insert ID: 146
+2026-01-14 02:08:43 - logActivity called: action=reduce_strikes, table=misconducts, record=1
+  UserID: 53
+  Result: SUCCESS
+  Last Insert ID: 147
+2026-01-14 02:27:08 - logActivity called: action=logout, table=guidance_users, record=53
+  UserID: 53
+  Result: SUCCESS
+  Last Insert ID: 148
+2026-01-14 02:27:08 - logActivity called: action=logout, table=guidance_users, record=53
+  UserID: 53
+  Result: SUCCESS
+  Last Insert ID: 149
+2026-01-14 02:27:19 - logActivity called: action=login, table=guidance_users, record=4
+  UserID: 4
+  Result: SUCCESS
+  Last Insert ID: 150
+2026-01-14 02:30:10 - logActivity called: action=logout, table=guidance_users, record=4
+  UserID: 4
+  Result: SUCCESS
+  Last Insert ID: 151
+2026-01-14 02:31:19 - logActivity called: action=user_registration_linked, table=users, record=52
+  UserID: NULL
+  Result: SUCCESS
+  Last Insert ID: 152
+2026-01-14 02:47:28 - logActivity called: action=user_registration, table=users, record=54
+  UserID: NULL
+  Result: SUCCESS
+  Last Insert ID: 153
+2026-01-14 02:47:40 - logActivity called: action=login, table=guidance_users, record=54
+  UserID: 54
+  Result: SUCCESS
+  Last Insert ID: 154
+2026-01-14 02:49:46 - logActivity called: action=logout, table=guidance_users, record=54
+  UserID: 54
+  Result: SUCCESS
+  Last Insert ID: 155
+2026-01-14 02:50:02 - logActivity called: action=login, table=guidance_users, record=54
+  UserID: 54
+  Result: SUCCESS
+  Last Insert ID: 156
+2026-01-14 02:56:42 - logActivity called: action=upload_profile_picture, table=student_guidance, record=130
+  UserID: 54
+  Result: SUCCESS
+  Last Insert ID: 157
+2026-01-14 02:56:48 - logActivity called: action=update_profile, table=student_guidance, record=130
+  UserID: 54
+  Result: SUCCESS
+  Last Insert ID: 158
+2026-01-14 02:57:18 - logActivity called: action=logout, table=guidance_users, record=54
+  UserID: 54
+  Result: SUCCESS
+  Last Insert ID: 159
+2026-01-14 02:57:28 - logActivity called: action=login, table=guidance_users, record=4
+  UserID: 4
+  Result: SUCCESS
+  Last Insert ID: 160
+2026-01-14 02:57:41 - logActivity called: action=delete_student_profile, table=student_guidance, record=130
+  UserID: 4
+  Result: SUCCESS
+  Last Insert ID: 161
+2026-01-14 02:57:41 - logActivity called: action=delete_user, table=guidance_users, record=52
+  UserID: 4
+  Result: SUCCESS
+  Last Insert ID: 162
+2026-01-14 02:59:33 - logActivity called: action=logout, table=guidance_users, record=4
+  UserID: 4
+  Result: SUCCESS
+  Last Insert ID: 163
+2026-01-14 02:59:47 - logActivity called: action=login, table=guidance_users, record=54
+  UserID: 54
+  Result: SUCCESS
+  Last Insert ID: 164
+2026-01-14 02:59:55 - logActivity called: action=upload_profile_picture, table=student_guidance, record=130
+  UserID: 54
+  Result: SUCCESS
+  Last Insert ID: 165
+2026-01-14 02:59:59 - logActivity called: action=update_profile, table=student_guidance, record=130
+  UserID: 54
+  Result: SUCCESS
+  Last Insert ID: 166
+2026-01-14 03:00:04 - logActivity called: action=logout, table=guidance_users, record=54
+  UserID: 54
+  Result: SUCCESS
+  Last Insert ID: 167
+2026-01-14 03:00:11 - logActivity called: action=login, table=guidance_users, record=54
+  UserID: 54
+  Result: SUCCESS
+  Last Insert ID: 168
+2026-01-14 03:00:19 - logActivity called: action=logout, table=guidance_users, record=54
+  UserID: 54
+  Result: SUCCESS
+  Last Insert ID: 169
+2026-01-14 03:02:55 - logActivity called: action=login, table=guidance_users, record=54
+  UserID: 54
+  Result: SUCCESS
+  Last Insert ID: 170
+2026-01-14 03:03:13 - logActivity called: action=flag_student_involvement, table=cases, record=1
+  UserID: 54
+  Result: SUCCESS
+  Last Insert ID: 171
+2026-01-14 03:03:13 - logActivity called: action=create_case, table=cases, record=1
+  UserID: 54
+  Result: SUCCESS
+  Last Insert ID: 172
+2026-01-14 03:03:19 - logActivity called: action=logout, table=guidance_users, record=54
+  UserID: 54
+  Result: SUCCESS
+  Last Insert ID: 173
+2026-01-14 03:03:28 - logActivity called: action=login, table=guidance_users, record=53
+  UserID: 53
+  Result: SUCCESS
+  Last Insert ID: 174
+2026-01-14 03:03:54 - logActivity called: action=report_accepted, table=cases, record=1
+  UserID: 54
+  Result: SUCCESS
+  Last Insert ID: 175
+2026-01-14 03:04:30 - logActivity called: action=logout, table=guidance_users, record=53
+  UserID: 53
+  Result: SUCCESS
+  Last Insert ID: 176
+2026-01-14 03:04:30 - logActivity called: action=logout, table=guidance_users, record=53
+  UserID: 53
+  Result: SUCCESS
+  Last Insert ID: 177
+2026-01-14 03:04:39 - logActivity called: action=login, table=guidance_users, record=4
+  UserID: 4
+  Result: SUCCESS
+  Last Insert ID: 178
+2026-01-14 03:04:52 - logActivity called: action=delete_case, table=cases, record=1
+  UserID: 4
+  Result: SUCCESS
+  Last Insert ID: 179
+2026-01-14 13:35:53 - logActivity called: action=user_registration_linked, table=users, record=83
+  UserID: NULL
+  Result: SUCCESS
+  Last Insert ID: 139
+2026-01-14 13:36:42 - logActivity called: action=login, table=guidance_users, record=83
+  UserID: 83
+  Result: SUCCESS
+  Last Insert ID: 140
+2026-01-14 13:37:19 - logActivity called: action=logout, table=guidance_users, record=83
+  UserID: 83
+  Result: SUCCESS
+  Last Insert ID: 141
+2026-01-14 13:37:20 - logActivity called: action=logout, table=guidance_users, record=83
+  UserID: 83
+  Result: SUCCESS
+  Last Insert ID: 142
+2026-01-14 13:38:51 - logActivity called: action=user_registration, table=users, record=84
+  UserID: NULL
+  Result: SUCCESS
+  Last Insert ID: 143
+2026-01-14 13:39:15 - logActivity called: action=login, table=guidance_users, record=84
+  UserID: 84
+  Result: SUCCESS
+  Last Insert ID: 144
+2026-01-14 13:39:23 - logActivity called: action=logout, table=guidance_users, record=84
+  UserID: 84
+  Result: SUCCESS
+  Last Insert ID: 145
+2026-01-14 13:39:54 - logActivity called: action=login, table=guidance_users, record=83
+  UserID: 83
+  Result: SUCCESS
+  Last Insert ID: 146
+2026-01-14 13:40:06 - logActivity called: action=upload_profile_picture, table=student_guidance, record=1000010
+  UserID: 83
+  Result: SUCCESS
+  Last Insert ID: 147
+2026-01-14 13:40:27 - logActivity called: action=update_profile, table=student, record=1000010
+  UserID: 83
+  Result: SUCCESS
+  Last Insert ID: 148
+2026-01-14 13:40:34 - logActivity called: action=update_profile, table=student_guidance, record=1000010
+  UserID: 83
+  Result: SUCCESS
+  Last Insert ID: 149
+2026-01-14 13:40:45 - logActivity called: action=logout, table=guidance_users, record=83
+  UserID: 83
+  Result: SUCCESS
+  Last Insert ID: 150
+2026-01-14 13:41:14 - logActivity called: action=login, table=guidance_users, record=83
+  UserID: 83
+  Result: SUCCESS
+  Last Insert ID: 151
+2026-01-14 13:41:20 - logActivity called: action=logout, table=guidance_users, record=83
+  UserID: 83
+  Result: SUCCESS
+  Last Insert ID: 152
+2026-01-14 13:42:44 - logActivity called: action=login, table=guidance_users, record=4
+  UserID: 4
+  Result: SUCCESS
+  Last Insert ID: 153
+2026-01-14 13:43:22 - logActivity called: action=delete_student_profile, table=student_guidance, record=1000009
+  UserID: 4
+  Result: SUCCESS
+  Last Insert ID: 154
+2026-01-14 13:43:22 - logActivity called: action=delete_user, table=guidance_users, record=84
+  UserID: 4
+  Result: SUCCESS
+  Last Insert ID: 155
+2026-01-14 13:44:01 - logActivity called: action=logout, table=guidance_users, record=4
+  UserID: 4
+  Result: SUCCESS
+  Last Insert ID: 156
+2026-01-14 13:44:46 - logActivity called: action=user_registration_linked, table=users, record=85
+  UserID: NULL
+  Result: SUCCESS
+  Last Insert ID: 157
+2026-01-14 13:45:03 - logActivity called: action=login, table=guidance_users, record=85
+  UserID: 85
+  Result: SUCCESS
+  Last Insert ID: 158
+2026-01-14 13:45:23 - logActivity called: action=upload_profile_picture, table=student_guidance, record=1000009
+  UserID: 85
+  Result: SUCCESS
+  Last Insert ID: 159
+2026-01-14 13:45:36 - logActivity called: action=update_profile, table=student, record=1000009
+  UserID: 85
+  Result: SUCCESS
+  Last Insert ID: 160
+2026-01-14 13:45:57 - logActivity called: action=update_profile, table=student_guidance, record=1000009
+  UserID: 85
+  Result: SUCCESS
+  Last Insert ID: 161
+2026-01-14 13:46:44 - logActivity called: action=flag_student_involvement, table=cases, record=1
+  UserID: 85
+  Result: SUCCESS
+  Last Insert ID: 162
+2026-01-14 13:46:44 - logActivity called: action=create_case, table=cases, record=1
+  UserID: 85
+  Result: SUCCESS
+  Last Insert ID: 163
+2026-01-14 13:47:14 - logActivity called: action=logout, table=guidance_users, record=85
+  UserID: 85
+  Result: SUCCESS
+  Last Insert ID: 164
+2026-01-14 13:47:32 - logActivity called: action=login, table=guidance_users, record=4
+  UserID: 4
+  Result: SUCCESS
+  Last Insert ID: 165
+2026-01-14 13:50:08 - logActivity called: action=create_user_senior_counselor, table=guidance_users, record=86
+  UserID: 4
+  Result: SUCCESS
+  Last Insert ID: 166
+2026-01-14 13:50:47 - logActivity called: action=report_accepted, table=cases, record=1
+  UserID: 85
+  Result: SUCCESS
+  Last Insert ID: 167
+2026-01-14 13:53:17 - logActivity called: action=delete_student_profile, table=student_guidance, record=1000010
+  UserID: 4
+  Result: SUCCESS
+  Last Insert ID: 168
+2026-01-14 13:53:17 - logActivity called: action=delete_user, table=guidance_users, record=83
+  UserID: 4
+  Result: SUCCESS
+  Last Insert ID: 169
+2026-01-14 13:54:13 - logActivity called: action=logout, table=guidance_users, record=4
+  UserID: 4
+  Result: SUCCESS
+  Last Insert ID: 170
+2026-01-14 13:54:46 - logActivity called: action=login, table=guidance_users, record=86
+  UserID: 86
+  Result: SUCCESS
+  Last Insert ID: 171
+2026-01-14 13:59:36 - logActivity called: action=logout, table=guidance_users, record=86
+  UserID: 86
+  Result: SUCCESS
+  Last Insert ID: 173
+2026-01-14 13:59:37 - logActivity called: action=logout, table=guidance_users, record=86
+  UserID: 86
+  Result: SUCCESS
+  Last Insert ID: 174
+2026-01-14 13:59:50 - logActivity called: action=login, table=guidance_users, record=85
+  UserID: 85
+  Result: SUCCESS
+  Last Insert ID: 175
+2026-01-14 14:02:17 - logActivity called: action=decline_appointment, table=appointments, record=1
+  UserID: 85
+  Result: SUCCESS
+  Last Insert ID: 176
+2026-01-14 14:03:04 - logActivity called: action=appointment_scheduled, table=appointments, record=2
+  UserID: 85
+  Result: SUCCESS
+  Last Insert ID: 177
+2026-01-14 14:03:26 - logActivity called: action=logout, table=guidance_users, record=85
+  UserID: 85
+  Result: SUCCESS
+  Last Insert ID: 178
+2026-01-14 14:03:36 - logActivity called: action=login, table=guidance_users, record=85
+  UserID: 85
+  Result: SUCCESS
+  Last Insert ID: 179
+2026-01-14 14:04:25 - logActivity called: action=logout, table=guidance_users, record=85
+  UserID: 85
+  Result: SUCCESS
+  Last Insert ID: 180
+2026-01-14 14:04:37 - logActivity called: action=login, table=guidance_users, record=86
+  UserID: 86
+  Result: SUCCESS
+  Last Insert ID: 181
+2026-01-14 14:05:36 - logActivity called: action=global_search, table=search, record=
+  UserID: 86
+  Result: SUCCESS
+  Last Insert ID: 183
+2026-01-14 14:10:51 - logActivity called: action=create_note, table=sessions, record=1
+  UserID: 86
+  Result: SUCCESS
+  Last Insert ID: 184
+2026-01-14 14:11:06 - logActivity called: action=update_case, table=cases, record=1
+  UserID: 86
+  Result: SUCCESS
+  Last Insert ID: 185
+2026-01-14 14:11:37 - logActivity called: action=create_case_document, table=case_documents, record=2
+  UserID: 86
+  Result: SUCCESS
+  Last Insert ID: 186
+2026-01-14 14:12:08 - logActivity called: action=update_case, table=cases, record=1
+  UserID: 86
+  Result: SUCCESS
+  Last Insert ID: 187
+2026-01-14 14:12:18 - logActivity called: action=update_case, table=cases, record=1
+  UserID: 86
+  Result: SUCCESS
+  Last Insert ID: 188
+2026-01-14 14:13:51 - logActivity called: action=logout, table=guidance_users, record=86
+  UserID: 86
+  Result: SUCCESS
+  Last Insert ID: 189
+2026-01-14 14:13:51 - logActivity called: action=logout, table=guidance_users, record=86
+  UserID: 86
+  Result: SUCCESS
+  Last Insert ID: 190
+2026-01-14 14:14:05 - logActivity called: action=login, table=guidance_users, record=4
+  UserID: 4
+  Result: SUCCESS
+  Last Insert ID: 191
+2026-01-14 14:16:14 - logActivity called: action=create_note, table=sessions, record=5
+  UserID: 4
+  Result: SUCCESS
+  Last Insert ID: 192
+2026-01-14 14:16:23 - logActivity called: action=update_note, table=sessions, record=5
+  UserID: 4
+  Result: SUCCESS
+  Last Insert ID: 193
+2026-01-14 14:16:36 - logActivity called: action=create_case_document, table=case_documents, record=3
+  UserID: 4
+  Result: SUCCESS
+  Last Insert ID: 194
+2026-01-14 14:16:40 - logActivity called: action=preview_document, table=case_documents, record=2
+  UserID: 4
+  Result: SUCCESS
+  Last Insert ID: 195
+2026-01-14 14:16:46 - logActivity called: action=download_document, table=case_documents, record=2
+  UserID: 4
+  Result: SUCCESS
+  Last Insert ID: 196
+2026-01-14 14:17:31 - logActivity called: action=delete_document, table=case_documents, record=2
+  UserID: 4
+  Result: SUCCESS
+  Last Insert ID: 197
+2026-01-14 14:30:50 - logActivity called: action=create_misconduct, table=misconducts, record=1
+  UserID: 4
+  Result: SUCCESS
+  Last Insert ID: 198
+2026-01-14 14:31:30 - logActivity called: action=reduce_strikes, table=misconducts, record=1
+  UserID: 4
+  Result: SUCCESS
+  Last Insert ID: 199
+2026-01-14 14:33:58 - logActivity called: action=update_misconduct, table=misconducts, record=1
+  UserID: 4
+  Result: SUCCESS
+  Last Insert ID: 200
+2026-01-14 14:33:58 - logActivity called: action=update_misconduct, table=misconducts, record=1
+  UserID: 4
+  Result: SUCCESS
+  Last Insert ID: 201
+2026-01-14 14:33:59 - logActivity called: action=update_misconduct, table=misconducts, record=1
+  UserID: 4
+  Result: SUCCESS
+  Last Insert ID: 202
+2026-01-14 14:34:00 - logActivity called: action=update_misconduct, table=misconducts, record=1
+  UserID: 4
+  Result: SUCCESS
+  Last Insert ID: 203
+2026-01-14 14:34:02 - logActivity called: action=update_misconduct, table=misconducts, record=1
+  UserID: 4
+  Result: SUCCESS
+  Last Insert ID: 204
+2026-01-14 14:34:47 - logActivity called: action=reduce_strikes, table=misconducts, record=1
+  UserID: 4
+  Result: SUCCESS
+  Last Insert ID: 205
+2026-01-14 14:45:56 - logActivity called: action=login, table=guidance_users, record=4
+  UserID: 4
+  Result: SUCCESS
+  Last Insert ID: 206
+2026-01-14 15:12:12 - logActivity called: action=create_user_general_counselor, table=guidance_users, record=88
+  UserID: 4
+  Result: SUCCESS
+  Last Insert ID: 207
+2026-01-14 15:12:55 - logActivity called: action=remove_case_counselor, table=case_counselors, record=
+  UserID: 4
+  Result: SUCCESS
+  Last Insert ID: 208
+2026-01-14 15:12:55 - logActivity called: action=assign_case_counselor, table=case_counselors, record=1
+  UserID: 4
+  Result: SUCCESS
+  Last Insert ID: 209
+2026-01-14 15:12:55 - logActivity called: action=update_case, table=cases, record=1
+  UserID: 4
+  Result: SUCCESS
+  Last Insert ID: 210
+2026-01-14 15:13:11 - logActivity called: action=logout, table=guidance_users, record=4
+  UserID: 4
+  Result: SUCCESS
+  Last Insert ID: 211
+2026-01-14 15:13:20 - logActivity called: action=login, table=guidance_users, record=88
+  UserID: 88
+  Result: SUCCESS
+  Last Insert ID: 212
+2026-01-14 15:14:10 - logActivity called: action=logout, table=guidance_users, record=88
+  UserID: 88
+  Result: SUCCESS
+  Last Insert ID: 214
+2026-01-14 15:15:22 - logActivity called: action=login, table=guidance_users, record=4
+  UserID: 4
+  Result: SUCCESS
+  Last Insert ID: 215
+2026-01-14 15:15:40 - logActivity called: action=remove_case_counselor, table=case_counselors, record=
+  UserID: 4
+  Result: SUCCESS
+  Last Insert ID: 216
+2026-01-14 15:15:40 - logActivity called: action=assign_case_counselor, table=case_counselors, record=2
+  UserID: 4
+  Result: SUCCESS
+  Last Insert ID: 217
+2026-01-14 15:15:40 - logActivity called: action=update_case, table=cases, record=1
+  UserID: 4
+  Result: SUCCESS
+  Last Insert ID: 218
+2026-01-14 15:16:03 - logActivity called: action=global_search, table=search, record=
+  UserID: 4
+  Result: SUCCESS
+  Last Insert ID: 219
+2026-01-14 15:16:07 - logActivity called: action=global_search, table=search, record=
+  UserID: 4
+  Result: SUCCESS
+  Last Insert ID: 220
+2026-01-14 16:11:44 - logActivity called: action=logout, table=guidance_users, record=4
+  UserID: 4
+  Result: SUCCESS
+  Last Insert ID: 221
+2026-01-14 16:19:27 - logActivity called: action=user_registration_linked, table=users, record=87
+  UserID: NULL
+  Result: SUCCESS
+  Last Insert ID: 222
+2026-01-14 16:19:58 - logActivity called: action=login, table=guidance_users, record=87
+  UserID: 87
+  Result: SUCCESS
+  Last Insert ID: 223
+2026-01-14 16:21:07 - logActivity called: action=logout, table=guidance_users, record=87
+  UserID: 87
+  Result: SUCCESS
+  Last Insert ID: 224
+2026-01-14 16:21:25 - logActivity called: action=login, table=guidance_users, record=87
+  UserID: 87
+  Result: SUCCESS
+  Last Insert ID: 225
+2026-01-14 16:25:22 - logActivity called: action=login, table=guidance_users, record=87
+  UserID: 87
+  Result: SUCCESS
+  Last Insert ID: 228
+2026-01-14 16:32:08 - logActivity called: action=upload_profile_picture, table=student_guidance, record=1000010
+  UserID: 87
+  Result: SUCCESS
+  Last Insert ID: 237
+2026-01-14 16:32:39 - logActivity called: action=create_case, table=cases, record=3
+  UserID: 87
+  Result: SUCCESS
+  Last Insert ID: 238
+2026-01-14 16:33:42 - logActivity called: action=logout, table=guidance_users, record=87
+  UserID: 87
+  Result: SUCCESS
+  Last Insert ID: 239
+2026-01-14 16:33:51 - logActivity called: action=login, table=guidance_users, record=86
+  UserID: 86
+  Result: SUCCESS
+  Last Insert ID: 240
+2026-01-14 16:34:17 - logActivity called: action=logout, table=guidance_users, record=86
+  UserID: 86
+  Result: SUCCESS
+  Last Insert ID: 241
+2026-01-14 16:34:28 - logActivity called: action=login, table=guidance_users, record=4
+  UserID: 4
+  Result: SUCCESS
+  Last Insert ID: 242
+2026-01-14 16:36:12 - logActivity called: action=delete_case, table=cases, record=3
+  UserID: 4
+  Result: SUCCESS
+  Last Insert ID: 243
+2026-01-14 16:36:17 - logActivity called: action=logout, table=guidance_users, record=4
+  UserID: 4
+  Result: SUCCESS
+  Last Insert ID: 244
+2026-01-14 16:36:34 - logActivity called: action=login, table=guidance_users, record=87
+  UserID: 87
+  Result: SUCCESS
+  Last Insert ID: 245
+2026-01-14 16:37:00 - logActivity called: action=logout, table=guidance_users, record=87
+  UserID: 87
+  Result: SUCCESS
+  Last Insert ID: 246
+2026-01-14 16:37:20 - logActivity called: action=login, table=guidance_users, record=87
+  UserID: 87
+  Result: SUCCESS
+  Last Insert ID: 247
+2026-01-14 16:37:46 - logActivity called: action=logout, table=guidance_users, record=87
+  UserID: 87
+  Result: SUCCESS
+  Last Insert ID: 248
+2026-01-14 16:38:02 - logActivity called: action=login, table=guidance_users, record=87
+  UserID: 87
+  Result: SUCCESS
+  Last Insert ID: 249
+2026-01-14 16:38:15 - logActivity called: action=logout, table=guidance_users, record=87
+  UserID: 87
+  Result: SUCCESS
+  Last Insert ID: 250
+2026-01-14 16:38:22 - logActivity called: action=login, table=guidance_users, record=4
+  UserID: 4
+  Result: SUCCESS
+  Last Insert ID: 251
+2026-01-14 16:38:39 - logActivity called: action=logout, table=guidance_users, record=4
+  UserID: 4
+  Result: SUCCESS
+  Last Insert ID: 252
+2026-01-14 16:38:44 - logActivity called: action=login, table=guidance_users, record=86
+  UserID: 86
+  Result: SUCCESS
+  Last Insert ID: 253
+2026-01-14 16:38:47 - logActivity called: action=logout, table=guidance_users, record=86
+  UserID: 86
+  Result: SUCCESS
+  Last Insert ID: 254
+2026-01-14 16:38:59 - logActivity called: action=login, table=guidance_users, record=88
+  UserID: 88
+  Result: SUCCESS
+  Last Insert ID: 255
+2026-01-14 16:39:02 - logActivity called: action=logout, table=guidance_users, record=88
+  UserID: 88
+  Result: SUCCESS
+  Last Insert ID: 256
+2026-01-14 16:39:12 - logActivity called: action=login, table=guidance_users, record=87
+  UserID: 87
+  Result: SUCCESS
+  Last Insert ID: 257
+2026-01-14 16:39:36 - logActivity called: action=logout, table=guidance_users, record=87
+  UserID: 87
+  Result: SUCCESS
+  Last Insert ID: 258
+2026-01-14 16:39:46 - logActivity called: action=login, table=guidance_users, record=87
+  UserID: 87
+  Result: SUCCESS
+  Last Insert ID: 259
+2026-01-14 16:40:50 - logActivity called: action=logout, table=guidance_users, record=87
+  UserID: 87
+  Result: SUCCESS
+  Last Insert ID: 260
+2026-01-14 16:40:57 - logActivity called: action=login, table=guidance_users, record=87
+  UserID: 87
+  Result: SUCCESS
+  Last Insert ID: 261
+2026-01-14 16:41:13 - logActivity called: action=logout, table=guidance_users, record=87
+  UserID: 87
+  Result: SUCCESS
+  Last Insert ID: 262
+2026-01-14 16:41:22 - logActivity called: action=login, table=guidance_users, record=87
+  UserID: 87
+  Result: SUCCESS
+  Last Insert ID: 263
+2026-01-14 16:43:07 - logActivity called: action=logout, table=guidance_users, record=87
+  UserID: 87
+  Result: SUCCESS
+  Last Insert ID: 264
+2026-01-14 16:43:13 - logActivity called: action=login, table=guidance_users, record=87
+  UserID: 87
+  Result: SUCCESS
+  Last Insert ID: 265
+2026-01-14 16:44:27 - logActivity called: action=logout, table=guidance_users, record=87
+  UserID: 87
+  Result: SUCCESS
+  Last Insert ID: 266
+2026-01-14 16:44:35 - logActivity called: action=login, table=guidance_users, record=85
+  UserID: 85
+  Result: SUCCESS
+  Last Insert ID: 267
+2026-01-14 16:44:46 - logActivity called: action=logout, table=guidance_users, record=85
+  UserID: 85
+  Result: SUCCESS
+  Last Insert ID: 268
+2026-01-14 16:44:56 - logActivity called: action=login, table=guidance_users, record=87
+  UserID: 87
+  Result: SUCCESS
+  Last Insert ID: 269
+2026-01-14 16:45:04 - logActivity called: action=logout, table=guidance_users, record=87
+  UserID: 87
+  Result: SUCCESS
+  Last Insert ID: 270
+2026-01-14 16:45:11 - logActivity called: action=login, table=guidance_users, record=87
+  UserID: 87
+  Result: SUCCESS
+  Last Insert ID: 271
+2026-01-14 16:45:16 - logActivity called: action=logout, table=guidance_users, record=87
+  UserID: 87
+  Result: SUCCESS
+  Last Insert ID: 272
+2026-01-14 16:45:39 - logActivity called: action=login, table=guidance_users, record=87
+  UserID: 87
+  Result: SUCCESS
+  Last Insert ID: 273
+2026-01-14 16:50:32 - logActivity called: action=login, table=guidance_users, record=87
+  UserID: 87
+  Result: SUCCESS
+  Last Insert ID: 274
+2026-01-14 16:52:05 - logActivity called: action=logout, table=guidance_users, record=87
+  UserID: 87
+  Result: SUCCESS
+  Last Insert ID: 275
+2026-01-14 16:52:13 - logActivity called: action=login, table=guidance_users, record=87
+  UserID: 87
+  Result: SUCCESS
+  Last Insert ID: 276
+2026-01-14 16:52:19 - logActivity called: action=logout, table=guidance_users, record=87
+  UserID: 87
+  Result: SUCCESS
+  Last Insert ID: 277
+2026-01-14 16:52:26 - logActivity called: action=login, table=guidance_users, record=87
+  UserID: 87
+  Result: SUCCESS
+  Last Insert ID: 278
+2026-01-14 16:52:34 - logActivity called: action=logout, table=guidance_users, record=87
+  UserID: 87
+  Result: SUCCESS
+  Last Insert ID: 279
+2026-01-14 16:53:35 - logActivity called: action=login, table=guidance_users, record=4
+  UserID: 4
+  Result: SUCCESS
+  Last Insert ID: 280
+2026-01-14 16:53:40 - logActivity called: action=delete_student_profile, table=student_guidance, record=1000009
+  UserID: 4
+  Result: SUCCESS
+  Last Insert ID: 281
+2026-01-14 16:53:40 - logActivity called: action=delete_user, table=guidance_users, record=85
+  UserID: 4
+  Result: SUCCESS
+  Last Insert ID: 282
+2026-01-14 16:53:48 - logActivity called: action=delete_case, table=cases, record=1
+  UserID: 4
+  Result: SUCCESS
+  Last Insert ID: 283
+2026-01-14 16:54:12 - logActivity called: action=logout, table=guidance_users, record=4
+  UserID: 4
+  Result: SUCCESS
+  Last Insert ID: 284
+2026-01-14 16:54:19 - logActivity called: action=login, table=guidance_users, record=86
+  UserID: 86
+  Result: SUCCESS
+  Last Insert ID: 285
+2026-01-14 16:54:26 - logActivity called: action=logout, table=guidance_users, record=86
+  UserID: 86
+  Result: SUCCESS
+  Last Insert ID: 286
+2026-01-14 16:54:26 - logActivity called: action=logout, table=guidance_users, record=86
+  UserID: 86
+  Result: SUCCESS
+  Last Insert ID: 287
+2026-01-14 17:04:46 - logActivity called: action=login, table=guidance_users, record=90
+  UserID: 90
+  Result: SUCCESS
+  Last Insert ID: 288
+2026-01-14 17:05:12 - logActivity called: action=login, table=guidance_users, record=87
+  UserID: 87
+  Result: SUCCESS
+  Last Insert ID: 289
+2026-01-14 17:05:14 - logActivity called: action=logout, table=guidance_users, record=87
+  UserID: 87
+  Result: SUCCESS
+  Last Insert ID: 290
+2026-01-14 17:05:27 - logActivity called: action=login, table=guidance_users, record=87
+  UserID: 87
+  Result: SUCCESS
+  Last Insert ID: 291
+2026-01-14 17:10:47 - logActivity called: action=logout, table=guidance_users, record=87
+  UserID: 87
+  Result: SUCCESS
+  Last Insert ID: 292
+2026-01-14 17:13:13 - logActivity called: action=upload_profile_picture, table=student_guidance, record=1000010
+  UserID: 87
+  Result: SUCCESS
+  Last Insert ID: 293
+2026-01-14 17:15:30 - logActivity called: action=upload_profile_picture, table=student_guidance, record=1000010
+  UserID: 87
+  Result: SUCCESS
+  Last Insert ID: 294
+2026-01-14 17:17:27 - logActivity called: action=upload_profile_picture, table=student_guidance, record=1000010
+  UserID: 87
+  Result: SUCCESS
+  Last Insert ID: 295
+2026-01-14 17:19:28 - logActivity called: action=upload_profile_picture, table=student_guidance, record=1000010
+  UserID: 87
+  Result: SUCCESS
+  Last Insert ID: 296
+2026-01-14 17:22:25 - logActivity called: action=login, table=guidance_users, record=87
+  UserID: 87
+  Result: SUCCESS
+  Last Insert ID: 297
+2026-01-14 17:22:31 - logActivity called: action=logout, table=guidance_users, record=87
+  UserID: 87
+  Result: SUCCESS
+  Last Insert ID: 298
+2026-01-14 17:22:46 - logActivity called: action=login, table=guidance_users, record=4
+  UserID: 4
+  Result: SUCCESS
+  Last Insert ID: 299
+2026-01-14 17:22:51 - logActivity called: action=delete_student_profile, table=student_guidance, record=1000010
+  UserID: 4
+  Result: SUCCESS
+  Last Insert ID: 300
+2026-01-14 17:22:51 - logActivity called: action=delete_user, table=guidance_users, record=87
+  UserID: 4
+  Result: SUCCESS
+  Last Insert ID: 301
+2026-01-14 17:23:10 - logActivity called: action=logout, table=guidance_users, record=4
+  UserID: 4
+  Result: SUCCESS
+  Last Insert ID: 302
+2026-01-14 17:32:05 - logActivity called: action=user_registration_linked, table=users, record=92
+  UserID: NULL
+  Result: SUCCESS
+  Last Insert ID: 303
+2026-01-14 17:32:56 - logActivity called: action=login, table=guidance_users, record=92
+  UserID: 92
+  Result: SUCCESS
+  Last Insert ID: 304
+2026-01-14 17:33:02 - logActivity called: action=upload_profile_picture, table=student_guidance, record=1000013
+  UserID: 92
+  Result: SUCCESS
+  Last Insert ID: 305
+2026-01-14 17:33:13 - logActivity called: action=update_profile, table=student, record=1000013
+  UserID: 92
+  Result: SUCCESS
+  Last Insert ID: 306
+2026-01-14 17:33:17 - logActivity called: action=update_profile, table=student_guidance, record=1000013
+  UserID: 92
+  Result: SUCCESS
+  Last Insert ID: 307
+2026-01-14 17:35:52 - logActivity called: action=logout, table=guidance_users, record=92
+  UserID: 92
+  Result: SUCCESS
+  Last Insert ID: 308
+2026-01-14 17:36:00 - logActivity called: action=login, table=guidance_users, record=92
+  UserID: 92
+  Result: SUCCESS
+  Last Insert ID: 309
+2026-01-14 17:36:20 - logActivity called: action=upload_profile_picture, table=student_guidance, record=1000013
+  UserID: 92
+  Result: SUCCESS
+  Last Insert ID: 310
+2026-01-14 17:36:28 - logActivity called: action=upload_profile_picture, table=student_guidance, record=1000013
+  UserID: 92
+  Result: SUCCESS
+  Last Insert ID: 311
+2026-01-14 17:41:46 - logActivity called: action=create_case, table=cases, record=4
+  UserID: 92
+  Result: SUCCESS
+  Last Insert ID: 312
+2026-01-14 17:41:56 - logActivity called: action=logout, table=guidance_users, record=92
+  UserID: 92
+  Result: SUCCESS
+  Last Insert ID: 313
+2026-01-14 17:42:06 - logActivity called: action=login, table=guidance_users, record=86
+  UserID: 86
+  Result: SUCCESS
+  Last Insert ID: 314
+2026-01-14 17:42:38 - logActivity called: action=report_accepted, table=cases, record=4
+  UserID: 92
+  Result: SUCCESS
+  Last Insert ID: 315
+2026-01-14 17:43:46 - logActivity called: action=logout, table=guidance_users, record=86
+  UserID: 86
+  Result: SUCCESS
+  Last Insert ID: 317
+2026-01-14 17:43:55 - logActivity called: action=login, table=guidance_users, record=92
+  UserID: 92
+  Result: SUCCESS
+  Last Insert ID: 318
+2026-01-14 17:44:05 - logActivity called: action=confirm_appointment, table=appointments, record=3
+  UserID: 92
+  Result: SUCCESS
+  Last Insert ID: 319
+2026-01-14 17:44:17 - logActivity called: action=logout, table=guidance_users, record=92
+  UserID: 92
+  Result: SUCCESS
+  Last Insert ID: 320
+2026-01-14 17:48:07 - logActivity called: action=login, table=guidance_users, record=92
+  UserID: 92
+  Result: SUCCESS
+  Last Insert ID: 323
+2026-01-14 17:49:06 - logActivity called: action=logout, table=guidance_users, record=92
+  UserID: 92
+  Result: SUCCESS
+  Last Insert ID: 324
+2026-01-14 17:55:47 - logActivity called: action=login, table=guidance_users, record=92
+  UserID: 92
+  Result: SUCCESS
+  Last Insert ID: 325
+2026-01-14 17:56:29 - logActivity called: action=create_case, table=cases, record=5
+  UserID: 92
+  Result: SUCCESS
+  Last Insert ID: 326
+2026-01-14 17:56:35 - logActivity called: action=logout, table=guidance_users, record=92
+  UserID: 92
+  Result: SUCCESS
+  Last Insert ID: 327
+2026-01-14 17:56:45 - logActivity called: action=login, table=guidance_users, record=86
+  UserID: 86
+  Result: SUCCESS
+  Last Insert ID: 328
+2026-01-14 17:57:10 - logActivity called: action=report_accepted, table=cases, record=5
+  UserID: 92
+  Result: SUCCESS
+  Last Insert ID: 329
+2026-01-14 17:57:31 - logActivity called: action=logout, table=guidance_users, record=86
+  UserID: 86
+  Result: SUCCESS
+  Last Insert ID: 330
+2026-01-14 17:57:40 - logActivity called: action=login, table=guidance_users, record=4
+  UserID: 4
+  Result: SUCCESS
+  Last Insert ID: 331
+2026-01-14 17:57:59 - logActivity called: action=logout, table=guidance_users, record=4
+  UserID: 4
+  Result: SUCCESS
+  Last Insert ID: 332
+2026-01-14 17:58:06 - logActivity called: action=login, table=guidance_users, record=86
+  UserID: 86
+  Result: SUCCESS
+  Last Insert ID: 333
+2026-01-14 17:58:42 - logActivity called: action=create_note, table=sessions, record=6
+  UserID: 86
+  Result: SUCCESS
+  Last Insert ID: 334
+2026-01-14 17:59:39 - logActivity called: action=create_case_document, table=case_documents, record=7
+  UserID: 86
+  Result: SUCCESS
+  Last Insert ID: 335
+2026-01-14 18:01:56 - logActivity called: action=global_search, table=search, record=
+  UserID: 86
+  Result: SUCCESS
+  Last Insert ID: 336
+2026-01-14 18:03:05 - logActivity called: action=logout, table=guidance_users, record=86
+  UserID: 86
+  Result: SUCCESS
+  Last Insert ID: 337
+2026-01-14 18:03:05 - logActivity called: action=logout, table=guidance_users, record=86
+  UserID: 86
+  Result: SUCCESS
+  Last Insert ID: 338
+2026-01-14 18:03:26 - logActivity called: action=login, table=guidance_users, record=4
+  UserID: 4
+  Result: SUCCESS
+  Last Insert ID: 339
+2026-01-14 18:03:32 - logActivity called: action=delete_student_profile, table=student_guidance, record=1000013
+  UserID: 4
+  Result: SUCCESS
+  Last Insert ID: 340
+2026-01-14 18:03:32 - logActivity called: action=delete_user, table=guidance_users, record=92
+  UserID: 4
+  Result: SUCCESS
+  Last Insert ID: 341
+2026-01-14 18:03:35 - logActivity called: action=logout, table=guidance_users, record=4
+  UserID: 4
+  Result: SUCCESS
+  Last Insert ID: 342
+2026-01-14 18:03:46 - logActivity called: action=login, table=guidance_users, record=86
+  UserID: 86
+  Result: SUCCESS
+  Last Insert ID: 343
+2026-01-14 18:04:17 - logActivity called: action=logout, table=guidance_users, record=86
+  UserID: 86
+  Result: SUCCESS
+  Last Insert ID: 344
+2026-01-14 18:04:17 - logActivity called: action=logout, table=guidance_users, record=86
+  UserID: 86
+  Result: SUCCESS
+  Last Insert ID: 345
+2026-01-14 18:04:32 - logActivity called: action=user_registration, table=users, record=93
+  UserID: NULL
+  Result: SUCCESS
+  Last Insert ID: 346
+2026-01-14 18:05:21 - logActivity called: action=login, table=guidance_users, record=93
+  UserID: 93
+  Result: SUCCESS
+  Last Insert ID: 347
+2026-01-14 18:05:28 - logActivity called: action=update_profile, table=student, record=1000014
+  UserID: 93
+  Result: SUCCESS
+  Last Insert ID: 348
+2026-01-14 18:05:33 - logActivity called: action=update_profile, table=student_guidance, record=1000014
+  UserID: 93
+  Result: SUCCESS
+  Last Insert ID: 349
+2026-01-14 18:05:42 - logActivity called: action=upload_profile_picture, table=student_guidance, record=1000014
+  UserID: 93
+  Result: SUCCESS
+  Last Insert ID: 350
+2026-01-14 18:05:57 - logActivity called: action=create_case, table=cases, record=6
+  UserID: 93
+  Result: SUCCESS
+  Last Insert ID: 351
+2026-01-14 18:06:00 - logActivity called: action=logout, table=guidance_users, record=93
+  UserID: 93
+  Result: SUCCESS
+  Last Insert ID: 352
+2026-01-14 18:06:10 - logActivity called: action=login, table=guidance_users, record=86
+  UserID: 86
+  Result: SUCCESS
+  Last Insert ID: 353
+2026-01-14 18:06:40 - logActivity called: action=report_accepted, table=cases, record=6
+  UserID: 93
+  Result: SUCCESS
+  Last Insert ID: 354
+2026-01-14 18:07:06 - logActivity called: action=create_note, table=sessions, record=7
+  UserID: 86
+  Result: SUCCESS
+  Last Insert ID: 355
+2026-01-15 09:35:11 - logActivity called: action=login, table=guidance_users, record=86
+  UserID: 86
+  Result: SUCCESS
+  Last Insert ID: 366
+2026-01-15 14:17:58 - logActivity called: action=logout, table=guidance_users, record=80
+  UserID: 80
+  Result: SUCCESS
+  Last Insert ID: 445
+2026-01-15 14:17:58 - logActivity called: action=logout, table=guidance_users, record=80
+  UserID: 80
+  Result: SUCCESS
+  Last Insert ID: 446

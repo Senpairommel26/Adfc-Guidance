@@ -1,0 +1,683 @@
+/* --- Student Profile Specific Styles --- */
+
+/* Hide scrollbar for Chrome, Safari and Opera */
+html::-webkit-scrollbar,
+body::-webkit-scrollbar,
+*::-webkit-scrollbar {
+    display: none;
+}
+
+/* Hide scrollbar for IE, Edge and Firefox */
+html,
+body,
+* {
+    -ms-overflow-style: none;  /* IE and Edge */
+    scrollbar-width: none;  /* Firefox */
+}
+
+/* Page Layout (use shared student header styles; only control main content here) */
+.student-main-content {
+    max-width: 1200px;
+    margin: 25px auto 40px;
+    padding: 0 20px;
+}
+
+.welcome-section {
+    margin-bottom: 20px;
+}
+
+.welcome-section h1 {
+    font-size: 1.6em;
+    margin-bottom: 5px;
+}
+
+.welcome-section p {
+    color: var(--text-light);
+    font-size: 0.95em;
+}
+
+/* Dashboard-style grid and cards */
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
+    gap: 20px;
+}
+
+.chart-section {
+    background-color: var(--white);
+    border-radius: 10px;
+    padding: 18px 20px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.03);
+}
+
+.chart-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
+
+.chart-header h3 {
+    font-size: 1em;
+    font-weight: 600;
+}
+
+.chart-actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--text-light);
+}
+
+.chart-content {
+    margin-top: 5px;
+}
+
+.section-badge {
+    display: inline-block;
+    padding: 4px 10px;
+    border-radius: 999px;
+    background-color: var(--accent-blue);
+    color: var(--primary-blue);
+    font-size: 0.8em;
+    font-weight: 500;
+}
+
+/* Profile Grid Layout */
+.profile-grid {
+    grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+    gap: 25px;
+}
+
+/* Profile Header Section */
+.profile-header-section {
+    grid-column: 1 / -1;
+}
+
+.profile-header {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 15px 0;
+}
+
+.profile-avatar {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--primary-blue), var(--secondary-blue));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 2.5em;
+    flex-shrink: 0;
+}
+
+.profile-avatar img {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+}
+
+.profile-actions {
+    margin-top: 10px;
+}
+
+.profile-details h4 {
+    margin: 0 0 8px;
+    font-size: 1.5em;
+    color: var(--text-dark);
+    font-weight: 600;
+}
+
+.profile-details p {
+    margin: 0 0 5px;
+    color: var(--text-light);
+}
+
+.counselor-info {
+    font-size: 0.9em;
+    color: var(--primary-blue);
+    font-weight: 500;
+}
+
+/* Info Grid Styles */
+.info-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.info-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.info-item:last-child {
+    border-bottom: none;
+}
+
+.info-item strong {
+    color: var(--text-dark);
+    font-weight: 600;
+}
+
+.info-item span {
+    color: var(--text-light);
+    text-align: right;
+}
+
+.info-value {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 3px;
+    text-align: right;
+}
+
+.field-reminder {
+    color: var(--danger);
+    font-size: 0.78em;
+    line-height: 1.2;
+}
+
+/* Missing/required field highlighting (used by student_profile.js and server-side rendering) */
+.required-highlight {
+    box-shadow: 0 0 0 2px var(--danger);
+    border-radius: 6px;
+}
+
+.action-btn.required-highlight {
+    box-shadow: 0 0 0 2px var(--danger);
+}
+
+/* Editable Fields */
+.info-item.editable {
+    cursor: pointer;
+    transition: background-color 0.2s;
+    padding: 10px;
+    border-radius: 4px;
+}
+
+.info-item.editable:hover {
+    background-color: var(--accent-blue);
+}
+
+/* Update Form Section */
+.update-form-section {
+    grid-column: 1 / -1;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 600;
+    color: var(--text-dark);
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: 0.95em;
+    transition: border-color 0.2s;
+    box-sizing: border-box;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: var(--primary-blue);
+    box-shadow: 0 0 0 2px rgba(74, 144, 226, 0.2);
+}
+
+.full-width-btn {
+    width: 100%;
+    margin-top: 10px;
+}
+
+.form-note {
+    font-size: 0.85em;
+    color: var(--text-light);
+    text-align: center;
+    margin-top: 15px;
+    font-style: italic;
+}
+
+/* Modal layout tweaks for student profile */
+.student-body .modal-overlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(15, 23, 42, 0.35);
+    z-index: 1000;
+}
+
+.student-body .modal-overlay.active {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.student-body .modal-container {
+    max-width: 480px;
+    width: 100%;
+    background: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 18px 45px rgba(15, 23, 42, 0.25);
+    overflow: hidden;
+}
+
+.student-body .modal-header {
+    padding: 14px 18px;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.student-body .modal-header .close-modal {
+    display: none;
+}
+
+#upload-pic-modal .modal-header .close-modal {
+    display: inline-block;
+    background: transparent;
+    border: none;
+    font-size: 1.2em;
+    cursor: pointer;
+}
+
+.student-body .modal-body {
+    padding: 16px 18px 8px;
+}
+
+.student-body .modal-body .form-group {
+    margin-bottom: 16px;
+}
+
+.upload-preview-avatar {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    margin: 0 auto 14px;
+    background-color: var(--medium-gray);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.upload-preview-avatar img {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+}
+
+.student-body .modal-footer {
+    padding: 10px 18px 14px;
+    border-top: 1px solid var(--border-color);
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+}
+
+/* Log List Styles */
+.log-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.log-entry {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    padding: 12px;
+    border-radius: 6px;
+    background-color: var(--accent-blue);
+    transition: transform 0.2s;
+}
+
+.log-entry:hover {
+    transform: translateX(5px);
+}
+
+.log-date {
+    font-weight: 600;
+    color: var(--primary-blue);
+    min-width: 90px;
+    font-size: 0.9em;
+}
+
+.log-details {
+    color: var(--text-dark);
+    flex: 1;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+    .profile-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .profile-header-section,
+    .update-form-section {
+        grid-column: 1;
+    }
+}
+
+@media (max-width: 768px) {
+    .profile-header {
+        flex-direction: column;
+        text-align: center;
+        gap: 15px;
+    }
+    
+    .info-item {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 5px;
+    }
+    
+    .info-item span {
+        text-align: left;
+    }
+    
+    .log-entry {
+        flex-direction: column;
+        gap: 5px;
+    }
+    
+    .log-date {
+        min-width: auto;
+    }
+}
+
+/* --- Toast Notification Styles --- */
+#toast-container {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    z-index: 2000;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.toast {
+    background-color: var(--white);
+    color: var(--text-dark);
+    padding: 12px 18px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    opacity: 0;
+    transform: translateX(100%);
+    transition: all 0.4s cubic-bezier(0.215, 0.610, 0.355, 1);
+    min-width: 280px;
+    max-width: 350px;
+}
+
+.toast.show {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+.toast-icon {
+    font-size: 1.2em;
+}
+
+.toast.toast-success { border-left: 4px solid var(--success); }
+.toast.toast-success .toast-icon { color: var(--success); }
+
+.toast.toast-error { border-left: 4px solid var(--danger); }
+.toast.toast-error .toast-icon { color: var(--danger); }
+
+.toast.toast-warning { border-left: 4px solid var(--warning); }
+.toast.toast-warning .toast-icon { color: var(--warning); }
+
+.toast.toast-info { border-left: 4px solid var(--info); }
+.toast.toast-info .toast-icon { color: var(--info); }
+
+/* --- Button Loading State --- */
+.action-btn .btn-spinner {
+    display: none;
+}
+
+.action-btn.loading .btn-spinner {
+    display: inline-block;
+}
+
+.action-btn.loading .btn-text {
+    display: none;
+}
+
+.action-btn.loading {
+    cursor: not-allowed;
+    opacity: 0.8;
+}
+
+/* ============================================
+   RESPONSIVE DESIGN - Student Profile
+   ============================================ */
+
+/* Large Tablets (1024px - 1440px) */
+@media (max-width: 1440px) {
+    .student-main-content {
+        max-width: 100%;
+        padding: 20px 15px 30px;
+    }
+    
+    .profile-grid {
+        grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+        gap: 20px;
+    }
+    
+    .dashboard-grid {
+        grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+        gap: 18px;
+    }
+}
+
+/* Tablets (768px - 1024px) */
+@media (max-width: 1024px) {
+    .student-main-content {
+        padding: 18px 12px 25px;
+    }
+    
+    .welcome-section h1 {
+        font-size: 1.4em;
+    }
+    
+    .welcome-section p {
+        font-size: 0.9em;
+    }
+    
+    .profile-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+    
+    .dashboard-grid {
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 15px;
+    }
+    
+    .profile-avatar {
+        width: 70px;
+        height: 70px;
+        font-size: 2.2em;
+    }
+    
+    .profile-info h2 {
+        font-size: 1.3em;
+    }
+}
+
+/* Tablets Portrait (600px - 768px) */
+@media (max-width: 768px) {
+    .student-main-content {
+        padding: 15px 10px 20px;
+    }
+    
+    .welcome-section {
+        margin-bottom: 15px;
+    }
+    
+    .welcome-section h1 {
+        font-size: 1.3em;
+        margin-bottom: 3px;
+    }
+    
+    .welcome-section p {
+        font-size: 0.85em;
+    }
+    
+    .dashboard-grid {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+    
+    .profile-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+    
+    .profile-avatar {
+        width: 65px;
+        height: 65px;
+        font-size: 2em;
+    }
+    
+    .profile-info {
+        width: 100%;
+    }
+    
+    .profile-info h2 {
+        font-size: 1.2em;
+    }
+    
+    .profile-meta {
+        font-size: 0.85em;
+    }
+    
+    .chart-section {
+        padding: 15px;
+    }
+    
+    .chart-header h3 {
+        font-size: 0.95em;
+    }
+    
+    .info-row {
+        padding: 10px 12px;
+    }
+    
+    .info-label {
+        font-size: 0.8em;
+    }
+    
+    .info-value {
+        font-size: 0.9em;
+    }
+}
+
+/* Mobile Devices (max 600px) */
+@media (max-width: 600px) {
+    .student-main-content {
+        padding: 12px 8px 15px;
+    }
+    
+    .welcome-section h1 {
+        font-size: 1.2em;
+    }
+    
+    .welcome-section p {
+        font-size: 0.8em;
+    }
+    
+    .profile-header {
+        padding: 10px 0;
+    }
+    
+    .profile-avatar {
+        width: 60px;
+        height: 60px;
+        font-size: 1.8em;
+    }
+    
+    .profile-info h2 {
+        font-size: 1.1em;
+    }
+    
+    .profile-meta {
+        font-size: 0.8em;
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+    
+    .chart-section {
+        padding: 12px;
+        border-radius: 8px;
+    }
+    
+    .chart-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+    }
+    
+    .chart-header h3 {
+        font-size: 0.9em;
+    }
+    
+    .chart-actions {
+        gap: 6px;
+        font-size: 0.85em;
+    }
+    
+    .section-badge {
+        padding: 3px 8px;
+        font-size: 0.75em;
+    }
+    
+    .info-row {
+        padding: 8px 10px;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 4px;
+    }
+    
+    .info-label {
+        font-size: 0.75em;
+    }
+    
+    .info-value {
+        font-size: 0.85em;
+    }
+    
+    .toast {
+        min-width: 240px;
+        max-width: calc(100vw - 20px);
+        padding: 10px 14px;
+        font-size: 0.9em;
+    }
+}

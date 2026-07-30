@@ -1,0 +1,308 @@
+/* admin_side/misconducts/misconducts.css */
+body, .misconducts-container, table, input, select, textarea, button {
+    font-family: 'Segoe UI', 'Arial', sans-serif;
+}
+.misconducts-container {
+    width: 100%;
+    margin: 0;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 2px 12px rgba(44,62,80,0.07);
+    padding: 32px 40px 40px 40px;
+    box-sizing: border-box;
+    min-height: calc(100vh - 40px);
+    /* Remove max-width to allow full expansion */
+    max-width: none;
+}
+@media (min-width: 900px) {
+    .misconducts-container {
+        /* Full width with minimal margins */
+        width: 100%;
+        padding: 32px 24px 40px 24px;
+    }
+}
+#misconducts-table-container {
+    margin-top: 24px;
+    width: 100%; /* Ensure container takes full width */
+    max-height: calc(100vh - 400px);
+    /* Let the inner .table-responsive handle horizontal scrolling so the bar sits under the table */
+    overflow-y: auto;
+    overflow-x: visible;
+}
+/* Table should stretch */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+    font-size: 1em;
+    margin-bottom: 24px;
+    table-layout: auto; /* Changed to 'auto' to better handle nowrap */
+}
+table th, table td {
+    border: 1px solid #e6eaf0;
+    padding: 10px 12px;
+    text-align: left;
+    /* --- EDITED: Force content onto a single line for both headers and cells --- */
+    white-space: nowrap; 
+    /* -------------------------------------------------------------------------- */
+}
+
+/* Styled select to match app controls */
+.styled-select {
+    position: relative;
+    display: inline-block;
+    width: 100%;
+}
+.styled-select select {
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+    width: 100%;
+    padding: 10px 38px 10px 12px;
+    border: 1px solid var(--border-color, #dbe3ea);
+    border-radius: 6px;
+    background: #fff url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='20' height='20' viewBox='0 0 24 24'><path fill='%23004aad' d='M7 10l5 5 5-5z'/></svg>") no-repeat right 10px center/16px 16px;
+    font-size: 1em;
+}
+.styled-select select:focus {
+    outline: none;
+    border-color: #004aad;
+    box-shadow: 0 0 0 3px rgba(0,74,173,0.08);
+}
+
+/* Legend above table */
+.misconduct-legend {
+    display:flex;
+    gap:18px;
+    align-items:center;
+    margin: 12px 0 6px 0;
+    font-weight:600;
+    color: #2d3a4a;
+}
+.misconduct-legend .badge {
+    display:inline-flex;
+    align-items:center;
+    gap:8px;
+    padding:6px 10px;
+    border-radius:6px;
+    font-weight:600;
+}
+.badge.detention { background:#fff3e0; color:#ef6c00; border:1px solid rgba(239,108,0,0.12); }
+.badge.warning { background:#fff5f5; color:#e53e3e; border:1px solid rgba(229,62,62,0.08); }
+.badge.expelled { background:#fdecea; color:#9b2c2c; border:1px solid rgba(155,44,44,0.08); }
+
+/* Colored left borders for rows based on strikes */
+.misconducts-table tr { transition: border-left 0.15s ease; }
+.misconducts-table tr.strike-2 td { border-left: 6px solid #ef6c00; }
+.misconducts-table tr.strike-3 td { border-left: 6px solid #e53e3e; }
+.misconducts-table tr.strike-4 td { border-left: 6px solid #9b2c2c; }
+
+/* Add padding adjustment so left border doesn't collide visually */
+.misconducts-table td { padding-left: 14px; }
+table th {
+    background: #f4f6fa;
+    font-weight: 700;
+    color: #2d3a4a;
+}
+table tr:nth-child(even) {
+    background: #f9fbfd;
+}
+.modal {
+    position: fixed;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: rgba(0,0,0,0.5);
+    display: none;
+    align-items: flex-start;
+    justify-content: center;
+    z-index: 3000;
+    overflow-y: auto;
+    padding: 20px;
+}
+.modal.active {
+    display: flex !important;
+}
+.modal .modal-content {
+    background: #fff;
+    border-radius: 12px;
+    padding: 32px 28px;
+    min-width: 350px;
+    max-width: 650px;
+    width: 95%;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+    position: relative;
+    margin: 40px auto !important;
+}
+.close-modal {
+    position: absolute;
+    top: 12px;
+    right: 18px;
+    font-size: 1.5em;
+    color: #888;
+    cursor: pointer;
+}
+#misconduct-form label {
+    display: block;
+    margin-top: 12px;
+    font-weight: 600;
+}
+#misconduct-form input, #misconduct-form textarea {
+    width: 100%;
+    padding: 8px 10px;
+    margin-top: 4px;
+    border: 1px solid #dbe3ea;
+    border-radius: 5px;
+    font-size: 1em;
+}
+#misconduct-form button[type="submit"] {
+    margin-top: 18px;
+    width: 100%;
+}
+.action-btn, .action-btn.primary-btn, .action-btn.secondary-btn {
+    font-family: inherit;
+    font-size: 1em;
+    border-radius: 6px;
+    padding: 10px 18px;
+    font-weight: 600;
+    cursor: pointer;
+    border: none;
+    transition: background 0.2s, color 0.2s;
+}
+.action-btn.primary-btn {
+    background: #004aad;
+    color: #fff;
+}
+.action-btn.secondary-btn {
+    background: #e6eaf0;
+    color: #004aad;
+    margin-left: 8px;
+}
+.action-btn.primary-btn:hover, .action-btn.secondary-btn:hover {
+    filter: brightness(0.95);
+}
+/* Responsive for smaller screens */
+@media (max-width: 700px) {
+    .misconducts-container {
+        padding: 12px 4vw;
+    }
+    table th, table td {
+        /* Keep font size adjustment for smaller screens */
+        padding: 7px 4px; 
+        font-size: 0.97em;
+    }
+}
+
+/* Responsive wrapper to keep table from overlapping sidebar */
+.table-responsive {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: scroll !important; /* Always show scrollbar */
+    overflow-y: visible;
+    margin-bottom: 20px;
+    padding-bottom: 5px; /* Extra space for scrollbar visibility */
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    display: block;
+    background: #fff;
+    /* Custom scrollbar styling for better visibility */
+    scrollbar-width: auto;
+    scrollbar-color: #004aad #e8e8e8;
+}
+
+/* Webkit browsers (Chrome, Safari, Edge) - High visibility scrollbar */
+.table-responsive::-webkit-scrollbar {
+    height: 18px !important; /* Large scrollbar */
+    display: block !important;
+    background: #f5f5f5;
+}
+
+.table-responsive::-webkit-scrollbar-track {
+    background: #e8e8e8;
+    border-radius: 4px;
+    border: 2px solid #d0d0d0;
+    margin: 0 4px;
+}
+
+.table-responsive::-webkit-scrollbar-thumb {
+    background: #004aad; /* Brand color for high visibility */
+    border-radius: 4px;
+    border: 3px solid #e8e8e8;
+    min-width: 50px;
+}
+
+.table-responsive::-webkit-scrollbar-thumb:hover {
+    background: #003580;
+    cursor: pointer;
+}
+
+.table-responsive::-webkit-scrollbar-button {
+    width: 16px;
+    background: #d0d0d0;
+}
+
+.table-responsive::-webkit-scrollbar-button:hover {
+    background: #b0b0b0;
+}
+
+.table-responsive table {
+    min-width: 1600px; /* Increased to ensure wider scrolling */
+    width: max-content;
+    white-space: nowrap;
+    margin-bottom: 0;
+}
+
+/* Remove sticky positioning that was causing issues */
+.misconducts-table th:last-child,
+.misconducts-table td:last-child {
+    min-width: 180px;
+    text-align: center;
+    background: #fff;
+}
+
+.misconducts-table thead th:last-child {
+    background: #f8f9fa;
+}
+
+/* Ensure columns have proper widths */
+.misconducts-table th,
+.misconducts-table td {
+    padding: 12px;
+    border: 1px solid #ddd;
+}
+
+.misconducts-table td:nth-child(6) { /* Last Reason column */
+    max-width: 300px;
+    white-space: normal;
+    word-wrap: break-word;
+}
+
+/* Style for rows with strikes */
+.misconducts-table tr.strike-2 {
+    background: #fff3cd;
+}
+
+.misconducts-table tr.strike-3 {
+    background: #fff3cd;
+}
+
+.misconducts-table tr.strike-4 {
+    background: #f8d7da;
+}
+
+/* Ensure action buttons are clickable */
+.add-strike-btn,
+.reduce-strike-btn {
+    position: relative;
+    z-index: 10;
+    cursor: pointer !important;
+    pointer-events: auto !important;
+}
+
+.reduce-strike-btn {
+    background: #6c757d !important;
+    color: #fff !important;
+    margin-left: 5px;
+}
+
+.reduce-strike-btn:hover {
+    background: #5a6268 !important;
+}
